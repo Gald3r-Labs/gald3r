@@ -12,6 +12,23 @@ gald3r uses [Semantic Versioning](https://semver.org/).
 
 ---
 
+## [5.1.5] - 2026-11-30
+
+**The update check now tells you when a newer Gald3r is out.** Gald3r 5.1.5 is a patch release for 5.1.4. It fixes `gald3r version-check`, which could report "Up to date" on an old install.
+
+### The update check works without a sign-in
+
+- **It reads the public release list.** `gald3r version-check` asked only the Gald3r server, so it needed a signed-in account, and it accepted whatever version that server returned. On a 5.1.1 install it printed "Up to date" while 5.1.2 to 5.1.4 were public. It now reads the latest release from https://github.com/Gald3r-Labs/gald3r_core/releases, the same place `gald3r install update` installs from, and needs no sign-in.
+- **An older answer is never reported as "up to date".** If the only answer available names a version older than the one you are running, the check says the latest version is unknown.
+- **"Current" is the program you are running.** It was read from the project's identity file, which can name a different version.
+- **Clear messages when the lookup fails.** If GitHub refuses the request, usually the hourly limit for requests without a token, the check says so and tells you that setting `GITHUB_TOKEN` raises the limit. If nothing can be reached it says you are offline.
+- **The `/g-update` and `/g-upgrade` command text is corrected.** It named a release address that does not exist.
+- **Limits.** Pre-release ordering is not compared: a release candidate and its final release with the same number read as equal. This has been tested on Linux and tried on Windows; it has not been checked on macOS.
+
+**If you are on 5.1.4 or earlier,** do not rely on the old check. Run `gald3r install update`, which was not affected.
+
+**Upgrade note:** use the suite installer to update desktop applications; `gald3r install update` updates Core and its companions. Then run `gald3r upgrade-project` in each project so the updated rules, skills and hooks are installed, and restart existing agent sessions.
+
 ## [5.1.4] - 2026-11-30
 
 **Portable installs now keep their data in their own folder, and there is a third workflow mode.** Gald3r 5.1.4 is a patch release for 5.1.3. It completes the portable-install fix that 5.1.3 only started and adds SDLC Full as an opt-in workflow.
