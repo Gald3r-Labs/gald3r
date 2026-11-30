@@ -12,6 +12,31 @@ gald3r uses [Semantic Versioning](https://semver.org/).
 
 ---
 
+## [5.1.4] - 2026-11-30
+
+**Portable installs now keep their data in their own folder, and there is a third workflow mode.** Gald3r 5.1.4 is a patch release for 5.1.3. It completes the portable-install fix that 5.1.3 only started and adds SDLC Full as an opt-in workflow.
+
+### Portable installs: the fix is complete on Windows
+
+- **Nothing is written to your user profile in portable mode.** The 5.1.3 fix was partial: on Windows every command still unpacked about 180 embedded system files into `%LOCALAPPDATA%\gald3r` before portable mode took effect. Now portable mode is active before anything is unpacked, and those files stay in the portable folder.
+- **`gald3r doctor` still creates a `child_profile` folder** inside the portable home. It uses it when it probes other Gald3r builds it finds on your PATH, so those probes cannot write to your profile either.
+- **Limits.** This has been checked on Windows and Linux. It has not been checked on macOS. Normal installs are unchanged.
+
+### SDLC Full: a workflow you opt into
+
+- **A third workflow mode, next to lite and heavy.** Set `sdlc_mode: full` on a task or bug, in `PROJECT.md`, or in `.identity`. Full asks the coding agent for a written verification plan, scoped and recorded test evidence, and an independent read-only review.
+- **New pieces:** the `/g-sdlc-full` command, the SDLC Full skill and a read-only reviewer agent. The `g-go` commands now pick lite, full or heavy for each item.
+- **`--sdlc-mode` accepts `lite`, `full` or `heavy`** on `task add` and `bug add`.
+- **`full` no longer runs the heavy workflow.** In 5.1.3 it was accepted but fell back to heavy. If you set it then, the item now uses Full.
+- **Nothing selects Full for you.** No project type defaults to it.
+- **Limits.** In this release Full is a written procedure plus the advisory `gald3r verify` check. It does not enforce file ownership or isolation between agents.
+
+### Smaller fixes
+
+- **The workspace skill's example no longer shows a real host name and address.** It uses `build-box` and `192.0.2.10` instead.
+
+**Upgrade note:** use the suite installer to update desktop applications; `gald3r install update` updates Core and its companions. Then run `gald3r upgrade-project` in each project so the updated rules, skills and hooks are installed, and restart existing agent sessions.
+
 ## [5.1.3] - 2026-11-26
 
 **Gald3r stops rewriting your files behind your back, and keeps its scratch work out of your home folder.** Gald3r 5.1.3 is a patch release for 5.1.2. It fixes two background rewrites of project files, finishes a fix from a field report, moves part of a portable install's data into its own folder, and moves test and scratch folders next to the repository they belong to.
