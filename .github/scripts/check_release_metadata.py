@@ -36,9 +36,10 @@ def check_metadata(tag, pages):
     if not isinstance(body, str) or not body.strip():
         raise ValueError("Existing release has no notes")
     if version >= MIRROR_START:
+        checksum_name = "SHA256SUMS" if version[0] == 6 else "SHA256SUMS.txt"
         assets = release.get("assets")
         if not isinstance(assets, list) or not any(
-            isinstance(asset, dict) and asset.get("name") == "SHA256SUMS.txt"
+            isinstance(asset, dict) and asset.get("name") == checksum_name
             and asset.get("state") == "uploaded" and type(asset.get("size")) is int
             and asset["size"] > 0 for asset in assets
         ):

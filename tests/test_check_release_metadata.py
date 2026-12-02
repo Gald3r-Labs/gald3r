@@ -21,6 +21,14 @@ def release(tag="v5.0.54", draft=True):
 
 
 class MetadataTests(unittest.TestCase):
+    def test_v6_checksums_use_the_v6_basename(self):
+        for tag in ("v6.0.0-rc.1", "v6.0.0"):
+            record = release(tag, draft=False)
+            with self.assertRaises(ValueError):
+                checker.check_metadata(tag, [[record]])
+            record["assets"][0]["name"] = "SHA256SUMS"
+            self.assertEqual(checker.check_metadata(tag, [[record]]), "published")
+
     def test_staged_and_published_releases_are_never_changed(self):
         for draft in (True, False):
             pages = [[release(draft=draft)]]
