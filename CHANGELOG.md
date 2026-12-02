@@ -12,6 +12,29 @@ gald3r uses [Semantic Versioning](https://semver.org/).
 
 ---
 
+## 6.0.0
+
+### Project data and recovery
+
+- PostgreSQL stores project records and status history. The CLI and Throne read the same board. Writes refresh Markdown views for editors. Run `gald3r db rebuild` to preview regenerating those files from the board.
+- Tasks and bugs require a description. When you create a task, record its origin, objective, affected files or symbols, and why the work matters. For an owner-verbatim request, include the original wording.
+- Project logging uses the database and configurable retention. Portable mode can direct gald3r's data to a portable folder. Use `gald3r portable status` to check which root an invocation uses.
+- `gald3r upgrade --dry-run` previews the v5 import and the machine switch. The interactive upgrade backs up the target database before import and snapshots project files before refreshing them. [Upgrade guide](https://docs.gald3r.ai/6/upgrade-from-v5/)
+
+### Working with agents
+
+- The implementation consolidates related components into fewer repositories. Each project keeps one copy of its commands, rules, agents, skills and hooks in `.gald3r_crash`. Platform configuration points editors to those instructions.
+- Claude Code and Cursor are first-class launch integrations. The core computer-use skill covers attended window selection, screen capture and keyboard or mouse input. Desktop interaction requires an accessible session.
+- Choose Slim for task tracking, Full for a prose-guided software workflow, or Heavy for gated implementation and review with a single swarm coder. The project records workflow changes. Multi-coder Swarm remains experimental.
+- A workspace controller can send orders to its member projects and track their progress. A member retains its own board and resident agent.
+
+### Distribution
+
+- Install from an exact-tag Windows x64 ZIP and installer helper, an Apple Silicon macOS package, or a Linux x86-64 archive. The release includes one SHA-256 manifest covering all four files.
+- Version 6 becomes the current patch line at launch. [v5.1.5 downloads and release notes](https://github.com/Gald3r-Labs/gald3r/releases/tag/v5.1.5)
+
+---
+
 ## [5.1.5] - 2026-11-30
 
 **The update check now tells you when a newer Gald3r is out.** Gald3r 5.1.5 is a patch release for 5.1.4. It fixes `gald3r version-check`, which could report "Up to date" on an old install.
