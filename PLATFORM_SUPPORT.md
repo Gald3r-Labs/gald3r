@@ -1,50 +1,53 @@
-# Platform Support — all 38 platforms, with the honest gaps marked
+# Platform Support — the full platform list, with the honest gaps marked
 
-> **One binary, every platform.** Download `gald3r` from [gald3r_core releases](https://github.com/Gald3r-Labs/gald3r_core/releases), run `gald3r setup` in your project, then `gald3r platform install <name>` — the binary generates the exact, always-current overlay for that platform.
+> **One binary, every platform.** Download `gald3r` from [gald3r releases](https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.0.0), run `gald3r setup` in your project, then `gald3r platform install <name>` — the binary generates the exact, always-current overlay for a retained editor.
 
 The columns spell **C.R.A.S.H.** — **C**ommands, **R**ules, **A**gents, **S**kills, **H**ooks — plus **MCP** and engine tier (that's the "CRASH+"). This matrix is generated from the engine repo's canonical capability matrix; it deliberately marks what does **not** function today, not just what does.
 
-Legend: ✅ verified working · ⚠️ partial · ❌ not supported today · ❓ untested.
+Version 6 retains 22 platforms. The launch column records end-to-end verification. Capability cells on version 5 rows describe the historical integration.
 
-| Platform | **C**ommands | **R**ules | **A**gents | **S**kills | **H**ooks | MCP | Engine tier |
-|---|---|---|---|---|---|---|---|
-| [aider](platforms/aider.md) | ⚠ | ✅ | ❌ | ❌ | ⚠ | ❌ | CLI (L1) |
-| [amp](platforms/amp.md) | ❓ | ✅ | ❌ | ✅ | ❌ | ✅ | MCP (L2) |
-| [antigravity](platforms/antigravity.md) | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | MCP (L2) |
-| [astrbot](platforms/astrbot.md) | ❓ | ✅ | ❌ | ✅ | ❌ | ✅ | MCP (L2) |
-| [augment](platforms/augment.md) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | MCP (L2) |
-| [claude](platforms/claude.md) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | MCP (L2) |
-| [cline](platforms/cline.md) | ✅ | ✅ | ❌ | ✅ | ⚠ | ✅ | MCP (L2) |
-| [codebuddy](platforms/codebuddy.md) | ✅ | ✅ | ❓ | ✅ | ❌ | ✅ | MCP (L2) |
-| [codex](platforms/codex.md) | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | MCP (L2) |
-| [continue](platforms/continue.md) | ✅ | ✅ | ✅ | ⚠ | ❌ | ✅ | MCP (L2) |
-| [copilot](platforms/copilot.md) | ✅ | ✅ | ✅ | ✅ | ⚠ | ✅ | MCP (L2) |
-| [cursor](platforms/cursor.md) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | MCP (L2) |
-| [deepcode](platforms/deepcode.md) | ⚠ | ✅ | ❌ | ✅ | ❌ | ✅ | MCP (L2) |
-| [goose](platforms/goose.md) | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | MCP (L2) |
-| [hermes](platforms/hermes.md) | ⚠ | ✅ | ❌ | ✅ | ❌ | ✅ | MCP (L2) |
-| [junie](platforms/junie.md) | ✅ | ✅ | ✅ | ✅ | ⚠ | ✅ | MCP (L2) |
-| [kilo_code](platforms/kilo-code.md) | ✅ | ✅ | ❓ | ✅ | ❌ | ✅ | MCP (L2) |
-| [kimi](platforms/kimi.md) | ⚠ | ✅ | ❌ | ✅ | ❌ | ✅ | MCP (L2) |
-| [kiro](platforms/kiro.md) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | MCP (L2) |
-| [kiro_cli](platforms/kiro-cli.md) | ⚠ | ✅ | ⚠ | ✅ | ⚠ | ✅ | MCP (L2) |
-| [mimo-code](platforms/mimo.md) | ✅ | ✅ | ✅ | ⚠ | ⚠ | ✅ | MCP (L2) |
-| [mistral](platforms/mistral.md) | ⚠ | ⚠ | ✅ | ✅ | ⚠ | ✅ | MCP (L2) |
-| [openclaw](platforms/openclaw.md) | ⚠ | ✅ | ❌ | ✅ | ❌ | ✅ | MCP (L2) |
-| [opencode](platforms/opencode.md) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | MCP (L2) |
-| [openhands](platforms/openhands.md) | ⚠ | ✅ | ❌ | ✅ | ✅ | ✅ | MCP (L2) |
-| [pi](platforms/pi.md) | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | CLI (L1) |
-| [qoder](platforms/qoder.md) | ✅ | ✅ | ❓ | ✅ | ❌ | ✅ | MCP (L2) |
-| [qwen](platforms/qwen.md) | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | MCP (L2) |
-| [replit](platforms/replit.md) | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | MCP (L2) |
-| [roo](platforms/roo.md) | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | MCP (L2) |
-| [trae](platforms/trae.md) | ⚠ | ✅ | ❌ | ✅ | ❌ | ✅ | MCP (L2) |
-| [void](platforms/void.md) | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | MCP (L2) |
-| [warp](platforms/warp.md) | ⚠ | ✅ | ❌ | ✅ | ❌ | ✅ | MCP (L2) |
-| [windsurf](platforms/windsurf.md) | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | MCP (L2) |
-| [zcode](platforms/zcode.md) | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | MCP (L2) |
-| [zed](platforms/zed.md) | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | MCP (L2) |
-| [subq](platforms/subq.md) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | files-only (L0) |
+Legend: ✅ available in the profile · ⚠️ partial · ❌ not supported today · ❓ untested.
+
+| Platform | **C**ommands | **R**ules | **A**gents | **S**kills | **H**ooks | MCP | Engine tier | Launch status |
+|---|---|---|---|---|---|---|---|---|
+| [aider](https://docs.gald3r.ai/6/reference/platforms/aider/) | ⚠ | ✅ | ❌ | ❌ | ⚠ | ❌ | CLI (L1) | Version 5 only |
+| [amp](https://docs.gald3r.ai/6/reference/platforms/amp/) | ❓ | ✅ | ❌ | ✅ | ❌ | ✅ | MCP (L2) | Version 5 only |
+| [antigravity](https://docs.gald3r.ai/6/reference/platforms/antigravity/) | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | MCP (L2) | Retained; full support follows launch |
+| [astrbot](https://docs.gald3r.ai/6/reference/platforms/astrbot/) | ❓ | ✅ | ❌ | ✅ | ❌ | ✅ | MCP (L2) | Version 5 only |
+| [augment](https://docs.gald3r.ai/6/reference/platforms/augment/) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | MCP (L2) | Version 5 only |
+| [claude](https://docs.gald3r.ai/6/reference/platforms/claude/) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | MCP (L2) | Verified end to end |
+| [cline](https://docs.gald3r.ai/6/reference/platforms/cline/) | ✅ | ✅ | ❌ | ✅ | ⚠ | ✅ | MCP (L2) | Retained |
+| [codebuddy](https://docs.gald3r.ai/6/reference/platforms/codebuddy/) | ✅ | ✅ | ❓ | ✅ | ❌ | ✅ | MCP (L2) | Version 5 only |
+| [codex](https://docs.gald3r.ai/6/reference/platforms/codex/) | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | MCP (L2) | Retained; full support follows launch |
+| [continue](https://docs.gald3r.ai/6/reference/platforms/continue/) | ✅ | ✅ | ✅ | ⚠ | ❌ | ✅ | MCP (L2) | Version 5 only |
+| [copilot](https://docs.gald3r.ai/6/reference/platforms/copilot/) | ✅ | ✅ | ✅ | ✅ | ⚠ | ✅ | MCP (L2) | Retained |
+| [cursor](https://docs.gald3r.ai/6/reference/platforms/cursor/) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | MCP (L2) | Verified end to end |
+| [deepcode](https://docs.gald3r.ai/6/reference/platforms/deepcode/) | ⚠ | ✅ | ❌ | ✅ | ❌ | ✅ | MCP (L2) | Retained |
+| [goose](https://docs.gald3r.ai/6/reference/platforms/goose/) | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | MCP (L2) | Retained |
+| [hermes](https://docs.gald3r.ai/6/reference/platforms/hermes/) | ⚠ | ✅ | ❌ | ✅ | ❌ | ✅ | MCP (L2) | Retained |
+| [junie](https://docs.gald3r.ai/6/reference/platforms/junie/) | ✅ | ✅ | ✅ | ✅ | ⚠ | ✅ | MCP (L2) | Retained |
+| [kilo_code](https://docs.gald3r.ai/6/reference/platforms/kilo-code/) | ✅ | ✅ | ❓ | ✅ | ❌ | ✅ | MCP (L2) | Retained |
+| [kimi](https://docs.gald3r.ai/6/reference/platforms/kimi/) | ⚠ | ✅ | ❌ | ✅ | ❌ | ✅ | MCP (L2) | Retained |
+| [kiro](https://docs.gald3r.ai/6/reference/platforms/kiro/) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | MCP (L2) | Retained |
+| [kiro_cli](https://docs.gald3r.ai/6/reference/platforms/kiro-cli/) | ⚠ | ✅ | ⚠ | ✅ | ⚠ | ✅ | MCP (L2) | Version 5 only |
+| [mimo-code](https://docs.gald3r.ai/6/reference/platforms/mimo/) | ✅ | ✅ | ✅ | ⚠ | ⚠ | ✅ | MCP (L2) | Retained |
+| [mistral](https://docs.gald3r.ai/6/reference/platforms/mistral/) | ⚠ | ⚠ | ✅ | ✅ | ⚠ | ✅ | MCP (L2) | Retained |
+| [openclaw](https://docs.gald3r.ai/6/reference/platforms/openclaw/) | ⚠ | ✅ | ❌ | ✅ | ❌ | ✅ | MCP (L2) | Version 5 only |
+| [opencode](https://docs.gald3r.ai/6/reference/platforms/opencode/) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | MCP (L2) | Retained; full support follows launch |
+| [openhands](https://docs.gald3r.ai/6/reference/platforms/openhands/) | ⚠ | ✅ | ❌ | ✅ | ✅ | ✅ | MCP (L2) | Version 5 only |
+| [pi](https://docs.gald3r.ai/6/reference/platforms/pi/) | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | CLI (L1) | Retained |
+| [qoder](https://docs.gald3r.ai/6/reference/platforms/qoder/) | ✅ | ✅ | ❓ | ✅ | ❌ | ✅ | MCP (L2) | Retained |
+| [qwen](https://docs.gald3r.ai/6/reference/platforms/qwen/) | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | MCP (L2) | Retained |
+| [replit](https://docs.gald3r.ai/6/reference/platforms/replit/) | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | MCP (L2) | Version 5 only |
+| [roo](https://docs.gald3r.ai/6/reference/platforms/roo/) | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | MCP (L2) | Version 5 only |
+| [trae](https://docs.gald3r.ai/6/reference/platforms/trae/) | ⚠ | ✅ | ❌ | ✅ | ❌ | ✅ | MCP (L2) | Version 5 only |
+| [void](https://docs.gald3r.ai/6/reference/platforms/void/) | ❌ | ✅ | ❌ | ❌ | ❌ | ✅ | MCP (L2) | Version 5 only |
+| [warp](https://docs.gald3r.ai/6/reference/platforms/warp/) | ⚠ | ✅ | ❌ | ✅ | ❌ | ✅ | MCP (L2) | Retained |
+| [windsurf](https://docs.gald3r.ai/6/reference/platforms/windsurf/) | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | MCP (L2) | Retained |
+| [zcode](https://docs.gald3r.ai/6/reference/platforms/zcode/) | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | MCP (L2) | Version 5 only |
+| [zed](https://docs.gald3r.ai/6/reference/platforms/zed/) | ❌ | ✅ | ❌ | ✅ | ❌ | ✅ | MCP (L2) | Version 5 only |
+| [subq](https://docs.gald3r.ai/6/reference/platforms/subq/) | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | files-only (L0) | Version 5 only |
+| [gald3r](https://docs.gald3r.ai/6/reference/platforms/gald3r/) | ❌ | ❌ | — | ❌ | ❌ | ❌ | native (direct) | Native engine |
 
 ## Reading the CRASH columns
 
@@ -72,4 +75,4 @@ Tracked as tasks, not hidden:
 
 
 ---
-*Generated from the engine repo's canonical capability matrix (`.gald3r/PLATFORM_CAPABILITY_MATRIX.md`, reconciled T624) and `layout_map.yaml` by `scripts/generate_platform_support_docs.py` — do not hand-edit; regenerate.*
+*Capability data comes from the embedded platform matrix. The launch column follows the version 6 release roster.*

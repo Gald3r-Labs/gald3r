@@ -12,6 +12,20 @@ gald3r uses [Semantic Versioning](https://semver.org/).
 
 ---
 
+## [6.0.0 RC2](https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.0.0-rc.2) — December 2, 2026
+
+**V6 lets two people work on the same project board from different machines.** The CLI and Throne use PostgreSQL locally. World Tree shares changes between signed-in members of the same organization. On the public candidate, a Linux user edited a task, a second user received it on a Mac, and the Linux user received the Mac user's reply.
+
+- **Upgrade an existing board.** Back up the V5 project and run `gald3r upgrade --dry-run` to inspect the proposed migration. In a rehearsal on a copy of a real V5 project, all 29 tasks and 16 bugs retained their UUIDs, titles, and numeric IDs. V6 displays task numbers without the old T prefix or leading zeros. [Upgrade guide](upgrade-from-v5.md)
+- **Install one suite.** The Windows x64 ZIP and helper, Apple silicon macOS installer, and Linux x64 archive include the CLI and Throne. Each package passed a clean install, V5 board migration, and the Full workflow through independent review. The Mac installer is signed, notarized, and stapled.
+- **Choose a project workflow.** Lite tracks work. Full guides implementation and review. Swarm supports a single coder working in an isolated checkout. Claude Code and Cursor are the initial supported editor integrations. [Platform support](PLATFORM_SUPPORT.md)
+- **Identify the build.** Both candidates report version 6.0.0. Run `gald3r --version` to distinguish RC2 (`2026-12-02f`) from RC1 (`2026-12-02d`).
+- **Known issue.** Dispatching a session-executor worker to a different member repository can stop before the worker starts.
+
+V5.1.5 remains the stable release. [Download V5.1.5](https://github.com/Gald3r-Labs/gald3r_core/releases/tag/v5.1.5)
+
+---
+
 ## [5.1.5] - 2026-11-30
 
 **The update check now tells you when a newer Gald3r is out.** Gald3r 5.1.5 is a patch release for 5.1.4. It fixes `gald3r version-check`, which could report "Up to date" on an old install.
