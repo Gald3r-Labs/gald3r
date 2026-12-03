@@ -12,9 +12,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.0.0-rc.2"><img src="https://img.shields.io/github/v/release/Gald3r-Labs/gald3r?include_prereleases&label=version&color=blue" alt="latest gald3r version" /></a>
+  <a href="https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.0.0"><img src="https://img.shields.io/github/v/release/Gald3r-Labs/gald3r?label=version&color=blue" alt="latest gald3r version" /></a>
   <a href="https://github.com/Gald3r-Labs/gald3r_core"><img src="https://img.shields.io/badge/engine-gald3r__core-6f42c1" alt="engine" /></a>
-  <a href="https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.0.0-rc.2"><img src="https://img.shields.io/badge/OS-Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-informational" alt="Windows, macOS, Linux" /></a>
+  <a href="https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.0.0"><img src="https://img.shields.io/badge/OS-Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-informational" alt="Windows, macOS, Linux" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-FSL--1.1--Apache-green" alt="license" /></a>
 </p>
 
@@ -24,22 +24,22 @@
   <a href="PLATFORM_SUPPORT.md">Platform support</a>
 </p>
 
-<p align="center"><strong>Version 6 is available as release candidate 2.</strong><br />
-Choose RC2 to try PostgreSQL project boards and shared editing through World Tree.
-For the current stable release, <a href="https://github.com/Gald3r-Labs/gald3r_core/releases/tag/v5.1.5">download V5.1.5</a>.</p>
+<p align="center"><strong>Gald3r 6.0.0 is available.</strong><br />
+Use Gald3r 6 for PostgreSQL project boards and shared editing through World Tree.
+For projects staying on version 5, <a href="https://github.com/Gald3r-Labs/gald3r_core/releases/tag/v5.1.5">download V5.1.5</a>.</p>
 
 <h3 align="center">⬇️ &nbsp;Get gald3r</h3>
 
 <p align="center">
-  <a href="https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.0.0-rc.2"><img src="https://img.shields.io/badge/DOWNLOAD%20RC2-v6.0.0--rc.2-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Download the Gald3r 6.0.0 release candidate" /></a>
+  <a href="https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.0.0"><img src="https://img.shields.io/badge/DOWNLOAD-v6.0.0-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Download Gald3r 6.0.0" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Gald3r-Labs/gald3r/releases/download/v6.0.0-rc.2/gald3r-6.0.0-windows-amd64.zip"><img src="https://img.shields.io/badge/Windows-.zip%20suite-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Download gald3r for Windows" /></a>
+  <a href="https://github.com/Gald3r-Labs/gald3r/releases/download/v6.0.0/gald3r-6.0.0-windows-amd64.zip"><img src="https://img.shields.io/badge/Windows-.zip%20suite-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Download gald3r for Windows" /></a>
   &nbsp;
-  <a href="https://github.com/Gald3r-Labs/gald3r/releases/download/v6.0.0-rc.2/gald3r-6.0.0-darwin-arm64.pkg"><img src="https://img.shields.io/badge/macOS-.pkg%20installer-111111?style=for-the-badge&logo=apple&logoColor=white" alt="Download gald3r for macOS" /></a>
+  <a href="https://github.com/Gald3r-Labs/gald3r/releases/download/v6.0.0/gald3r-6.0.0-darwin-arm64.pkg"><img src="https://img.shields.io/badge/macOS-.pkg%20installer-111111?style=for-the-badge&logo=apple&logoColor=white" alt="Download gald3r for macOS" /></a>
   &nbsp;
-  <a href="https://github.com/Gald3r-Labs/gald3r/releases/download/v6.0.0-rc.2/gald3r-6.0.0-linux-amd64.tar.gz"><img src="https://img.shields.io/badge/Linux-.tar.gz-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Download gald3r for Linux" /></a>
+  <a href="https://github.com/Gald3r-Labs/gald3r/releases/download/v6.0.0/gald3r-6.0.0-linux-amd64.tar.gz"><img src="https://img.shields.io/badge/Linux-.tar.gz-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Download gald3r for Linux" /></a>
 </p>
 
 <p align="center">
@@ -110,18 +110,18 @@ Worktrees are leaner: disposable checkouts no longer rebuild code graphs by defa
 <!-- BEGIN: gald3r-downloads -->
 ## Downloads
 
-**Gald3r 6.0.0 RC2 (build `2026-12-02f`)**
+**Gald3r 6.0.0 (build `2026-12-02f`)**
 
-The Windows installer uses both the ZIP and the Python helper. [Download the v6.0.0 checksum manifest](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.0.0-rc.2/SHA256SUMS).
+The Windows installer uses both the ZIP and the Python helper. [Download the v6.0.0 checksum manifest](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.0.0/SHA256SUMS).
 
 | System | File | SHA-256 |
 |---|---|---|
-| Windows x64 | [gald3r-6.0.0-windows-amd64.zip](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.0.0-rc.2/gald3r-6.0.0-windows-amd64.zip) | <!-- sha256 gald3r-6.0.0-windows-amd64.zip -->`0bae5ef11d8f2c8c068c686f459aed181dcb0213f914d9eee16449095a523d8e`<!-- /sha256 --> |
-| Windows installer helper | [gald3r-install-windows.py](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.0.0-rc.2/gald3r-install-windows.py) | <!-- sha256 gald3r-install-windows.py -->`e33338e682cfe4c8f9c89145183bd09f919e892a5b15af8005960a499bc72eb9`<!-- /sha256 --> |
-| macOS on Apple Silicon | [gald3r-6.0.0-darwin-arm64.pkg](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.0.0-rc.2/gald3r-6.0.0-darwin-arm64.pkg) | <!-- sha256 gald3r-6.0.0-darwin-arm64.pkg -->`34b2325e56e6646fa133f60222c8829a3339a53222a662fa1b128e4d02ea327c`<!-- /sha256 --> |
-| Linux x86-64 | [gald3r-6.0.0-linux-amd64.tar.gz](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.0.0-rc.2/gald3r-6.0.0-linux-amd64.tar.gz) | <!-- sha256 gald3r-6.0.0-linux-amd64.tar.gz -->`07a9772ab347a7b1b57f1f4139a75f0565dce54432e5711e64f2e40258872462`<!-- /sha256 --> |
+| Windows x64 | [gald3r-6.0.0-windows-amd64.zip](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.0.0/gald3r-6.0.0-windows-amd64.zip) | <!-- sha256 gald3r-6.0.0-windows-amd64.zip -->`0bae5ef11d8f2c8c068c686f459aed181dcb0213f914d9eee16449095a523d8e`<!-- /sha256 --> |
+| Windows installer helper | [gald3r-install-windows.py](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.0.0/gald3r-install-windows.py) | <!-- sha256 gald3r-install-windows.py -->`e33338e682cfe4c8f9c89145183bd09f919e892a5b15af8005960a499bc72eb9`<!-- /sha256 --> |
+| macOS on Apple Silicon | [gald3r-6.0.0-darwin-arm64.pkg](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.0.0/gald3r-6.0.0-darwin-arm64.pkg) | <!-- sha256 gald3r-6.0.0-darwin-arm64.pkg -->`34b2325e56e6646fa133f60222c8829a3339a53222a662fa1b128e4d02ea327c`<!-- /sha256 --> |
+| Linux x86-64 | [gald3r-6.0.0-linux-amd64.tar.gz](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.0.0/gald3r-6.0.0-linux-amd64.tar.gz) | <!-- sha256 gald3r-6.0.0-linux-amd64.tar.gz -->`07a9772ab347a7b1b57f1f4139a75f0565dce54432e5711e64f2e40258872462`<!-- /sha256 --> |
 
-### Install RC2
+### Install Gald3r 6.0.0
 
 | System | Install |
 |---|---|
