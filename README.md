@@ -12,40 +12,52 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.0.0"><img src="https://img.shields.io/github/v/release/Gald3r-Labs/gald3r?label=version&color=blue" alt="latest gald3r version" /></a>
+  <a href="https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.1.182"><img src="https://img.shields.io/github/v/release/Gald3r-Labs/gald3r?label=version&color=blue" alt="latest gald3r version" /></a>
   <a href="https://github.com/Gald3r-Labs/gald3r_core"><img src="https://img.shields.io/badge/engine-gald3r__core-6f42c1" alt="engine" /></a>
-  <a href="https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.0.0"><img src="https://img.shields.io/badge/OS-Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-informational" alt="Windows, macOS, Linux" /></a>
+  <a href="https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.1.182"><img src="https://img.shields.io/badge/OS-Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-informational" alt="Windows, macOS, Linux" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-FSL--1.1--Apache-green" alt="license" /></a>
 </p>
 
 <p align="center">
-  <a href="https://docs.gald3r.ai/6/">Docs</a> ·
+  <a href="https://gald3r.ai/6/">Docs</a> ·
   <a href="CHANGELOG.md">Changelog</a> ·
   <a href="PLATFORM_SUPPORT.md">Platform support</a>
 </p>
 
-<p align="center"><strong>Gald3r 6.0.0 is available.</strong><br />
-Use Gald3r 6 for PostgreSQL project boards and shared editing through World Tree.
-For projects staying on version 5, <a href="https://github.com/Gald3r-Labs/gald3r_core/releases/tag/v5.1.5">download V5.1.5</a>.</p>
+<p align="center"><strong>Gald3r 6.1.182</strong><br />
+Install the Windows suite with the signed MSI, or download the Apple silicon macOS package or Linux x64 archive.
+Use <code>gald3r upgrade</code> for V5 and V6 projects.</p>
+
+<p align="center"><a href="https://gald3r.ai/apps/">Apps and tools</a> · <a href="https://gald3r.ai/6/command-reference/">CLI commands</a> · <a href="https://gald3r.ai/6/commands/">Editor commands</a> · <a href="https://github.com/Gald3r-Labs/gald3r_core/releases/tag/v5.1.5">V5 downloads</a></p>
 
 <h3 align="center">⬇️ &nbsp;Get gald3r</h3>
 
 <p align="center">
-  <a href="https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.0.0"><img src="https://img.shields.io/badge/DOWNLOAD-v6.0.0-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Download Gald3r 6.0.0" /></a>
+  <a href="https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.1.182"><img src="https://img.shields.io/badge/DOWNLOAD%20HERE-v6.1.182-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Download gald3r - version 6.1.182" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Gald3r-Labs/gald3r/releases/download/v6.0.0/gald3r-6.0.0-windows-amd64.zip"><img src="https://img.shields.io/badge/Windows-.zip%20suite-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Download gald3r for Windows" /></a>
+  <a href="https://github.com/Gald3r-Labs/gald3r/releases/download/v6.1.182/gald3r-6.1.182-windows-amd64.msi"><img src="https://img.shields.io/badge/Windows-MSI%20installer-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Download gald3r for Windows" /></a>
   &nbsp;
-  <a href="https://github.com/Gald3r-Labs/gald3r/releases/download/v6.0.0/gald3r-6.0.0-darwin-arm64.pkg"><img src="https://img.shields.io/badge/macOS-.pkg%20installer-111111?style=for-the-badge&logo=apple&logoColor=white" alt="Download gald3r for macOS" /></a>
+  <a href="https://github.com/Gald3r-Labs/gald3r/releases/download/v6.1.182/gald3r-6.1.182-darwin-arm64.pkg"><img src="https://img.shields.io/badge/macOS-.pkg%20installer-111111?style=for-the-badge&logo=apple&logoColor=white" alt="Download gald3r for macOS" /></a>
   &nbsp;
-  <a href="https://github.com/Gald3r-Labs/gald3r/releases/download/v6.0.0/gald3r-6.0.0-linux-amd64.tar.gz"><img src="https://img.shields.io/badge/Linux-.tar.gz-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Download gald3r for Linux" /></a>
+  <a href="https://github.com/Gald3r-Labs/gald3r/releases/download/v6.1.182/gald3r-6.1.182-linux-amd64.tar.gz"><img src="https://img.shields.io/badge/Linux-.tar.gz-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Download gald3r for Linux" /></a>
 </p>
 
 <p align="center">
   <strong><a href="#downloads">↓ Every file, every OS — packages and checksums</a></strong>
 </p>
 
+
+## Inside Gald3r 6.1.182
+
+Gald3r 6.1.182 replaces the withdrawn 6.1.181 release. If you have 6.0.0 or 6.1.181, install 6.1.182 once from the downloads page. Windows users can choose the signed MSI or extract the full portable ZIP into its own folder. From 6.1.182 onward, run `gald3r install update` for a verified command-line update.
+
+A desktop change needs an API fix. Link the desktop task and the API bug to one workspace order, open the workspace graph in Throne, and follow the handoff from either project’s communications view. On a shared board, use `gald3r db sync-status --verify` to compare the local records with World Tree.
+
+Already using Gald3r? A project rename now previews the changes across your database and workspace files. V5 upgrades carry bug history into PostgreSQL. Windows users can repair or update a running installation with the signed MSI.
+
+[Explore the complete changelog](CHANGELOG.md) · [Find your app](https://gald3r.ai/apps/)
 
 ---
 
@@ -94,9 +106,13 @@ First look is coming to the stream. Watch this space.</em></p>
 ---
 
 <!-- BEGIN: gald3r-release-highlights -->
-## Shared project boards in V6
+## Install the Windows suite with an MSI
 
-The CLI and Throne share a PostgreSQL board. Pick a [workflow](https://docs.gald3r.ai/6/workflows/) for your project, or [bring your version 5 board forward](https://docs.gald3r.ai/6/upgrade-from-v5/).
+Windows x64 users can now install Gald3r with a native wizard. The MSI installs the CLI and Throne together and adds the suite to your user PATH.
+
+## One board across your tools
+
+The CLI and Throne share a PostgreSQL board. Pick a [workflow](https://gald3r.ai/6/workflows/) for your project, or [bring your version 5 board forward](https://gald3r.ai/6/upgrade-from-v5/).
 
 ## New in 5.1.0: a rebuilt foundation for autonomous software delivery
 
@@ -110,30 +126,20 @@ Worktrees are leaner: disposable checkouts no longer rebuild code graphs by defa
 <!-- BEGIN: gald3r-downloads -->
 ## Downloads
 
-**Gald3r 6.0.0 (build `2026-12-02f`)**
+**gald3r 6.1.182 — choose the download for your computer.**
 
-The Windows installer uses both the ZIP and the Python helper. [Download the v6.0.0 checksum manifest](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.0.0/SHA256SUMS).
+On Windows, open the signed MSI. The ZIP is also available for portable use. [Download the v6.1.182 checksum manifest](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.1.182/SHA256SUMS).
 
 | System | File | SHA-256 |
 |---|---|---|
-| Windows x64 | [gald3r-6.0.0-windows-amd64.zip](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.0.0/gald3r-6.0.0-windows-amd64.zip) | <!-- sha256 gald3r-6.0.0-windows-amd64.zip -->`0bae5ef11d8f2c8c068c686f459aed181dcb0213f914d9eee16449095a523d8e`<!-- /sha256 --> |
-| Windows installer helper | [gald3r-install-windows.py](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.0.0/gald3r-install-windows.py) | <!-- sha256 gald3r-install-windows.py -->`e33338e682cfe4c8f9c89145183bd09f919e892a5b15af8005960a499bc72eb9`<!-- /sha256 --> |
-| macOS on Apple Silicon | [gald3r-6.0.0-darwin-arm64.pkg](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.0.0/gald3r-6.0.0-darwin-arm64.pkg) | <!-- sha256 gald3r-6.0.0-darwin-arm64.pkg -->`34b2325e56e6646fa133f60222c8829a3339a53222a662fa1b128e4d02ea327c`<!-- /sha256 --> |
-| Linux x86-64 | [gald3r-6.0.0-linux-amd64.tar.gz](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.0.0/gald3r-6.0.0-linux-amd64.tar.gz) | <!-- sha256 gald3r-6.0.0-linux-amd64.tar.gz -->`07a9772ab347a7b1b57f1f4139a75f0565dce54432e5711e64f2e40258872462`<!-- /sha256 --> |
+| Windows x64 portable ZIP | [gald3r-6.1.182-windows-amd64.zip](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.1.182/gald3r-6.1.182-windows-amd64.zip) | <!-- sha256 gald3r-6.1.182-windows-amd64.zip -->`9411cd141fb51c3a0e882ce13e6dba98ec4e1fb19e40dc1f85ef6565560b23cc`<!-- /sha256 --> |
+| Windows x64 installer | [gald3r-6.1.182-windows-amd64.msi](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.1.182/gald3r-6.1.182-windows-amd64.msi) | <!-- sha256 gald3r-6.1.182-windows-amd64.msi -->`e4316c4da1c5ad4f08c57a9ecd56acf498fe79e7b37ac4204030e15f176213a5`<!-- /sha256 --> |
+| macOS on Apple Silicon | [gald3r-6.1.182-darwin-arm64.pkg](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.1.182/gald3r-6.1.182-darwin-arm64.pkg) | <!-- sha256 gald3r-6.1.182-darwin-arm64.pkg -->`6aae984d1bd38b27db50ca3cc5f78f2ad2877825201798f3353f75446e3b65eb`<!-- /sha256 --> |
+| Linux x86-64 | [gald3r-6.1.182-linux-amd64.tar.gz](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.1.182/gald3r-6.1.182-linux-amd64.tar.gz) | <!-- sha256 gald3r-6.1.182-linux-amd64.tar.gz -->`2886fd765862cec78077921bb669084ccaf56e97730e9a537e546ad282fb1265`<!-- /sha256 --> |
 
-### Install Gald3r 6.0.0
+### Before installing
 
-| System | Install |
-|---|---|
-| Windows x64 | Download the ZIP and Python helper above into the same folder. Run the command below with Python 3.12 or later, then open a new terminal. |
-| macOS on Apple silicon | Verify the package checksum and open the signed, notarized installer. |
-| Linux x64 | Verify the archive checksum and extract it. Add the extracted suite directory to PATH. |
-
-```powershell
-python gald3r-install-windows.py --file gald3r-6.0.0-windows-amd64.zip --sha256 0bae5ef11d8f2c8c068c686f459aed181dcb0213f914d9eee16449095a523d8e
-```
-
-Run `gald3r --version` and look for build `2026-12-02f`. For a new project, run `gald3r setup` in its directory. To migrate a V5 project, back up its board and files, then review `gald3r upgrade --dry-run`. [Upgrade guide](upgrade-from-v5.md)
+Verify your download against the release checksum list. On Windows x64, open the MSI and follow the wizard. Then open a new terminal and run `gald3r --version`. On Apple silicon, open the signed and notarized package. On Linux x86-64, extract the archive and add the suite directory to your PATH.
 
 <!-- END: gald3r-downloads -->
 
@@ -198,7 +204,7 @@ have to re-derive your intent. Bugs work the same way: `gald3r bug add`.
 
 New releases ship frequently. Install the suite for your system, then check `gald3r --version`.
 
-Back up the project and its hidden state, then install the v6 suite. In the **existing project**, run `gald3r upgrade --dry-run`. Read the proposed import and machine-wide PostgreSQL switch before running `gald3r upgrade` interactively. The import backs up the target database first. The project file refresh takes a ZIP snapshot under `.gald3r_backups/`. The upgrade report lists recovery paths for retired instructions and edited files that need attention. Compare the migrated board with your original before resuming work. [Upgrade guide](https://docs.gald3r.ai/6/upgrade-from-v5/)
+Back up the project and its hidden state, then install the v6 suite. In the **existing project**, run `gald3r upgrade --dry-run`. Read the proposed import and machine-wide PostgreSQL switch before running `gald3r upgrade` interactively. The import backs up the target database first. The project file refresh takes a ZIP snapshot under `.gald3r_backups/`. The upgrade report lists recovery paths for retired instructions and edited files that need attention. Compare the migrated board with your original before resuming work. [Upgrade guide](https://gald3r.ai/6/upgrade-from-v5/)
 
 
 ---
@@ -208,45 +214,45 @@ Back up the project and its hidden state, then install the v6 suite. In the **ex
 
 The 22 retained platforms share a task board and bug tracker. The list also preserves the version 5 guides. For retained editors, use one binary, `gald3r platform install <name>`, and the files that platform actually reads land in your project. Full capability breakdown: [PLATFORM_SUPPORT.md](PLATFORM_SUPPORT.md).
 
-- **[Aider](https://docs.gald3r.ai/6/platforms/aider/)** — also searched as aider-chat, Aider AI — version 5 only
-- **[Amp](https://docs.gald3r.ai/6/platforms/amp/)** — also searched as Amp Code, Sourcegraph Amp — version 5 only
-- **[AstrBot](https://docs.gald3r.ai/6/platforms/astrbot/)** — version 5 only
-- **[Augment Code](https://docs.gald3r.ai/6/platforms/augment/)** — also searched as Auggie, Auggie CLI — version 5 only
-- **[Claude Code](https://docs.gald3r.ai/6/platforms/claude/)** — also searched as Claude, Anthropic Claude Code
-- **[Cline](https://docs.gald3r.ai/6/platforms/cline/)**
-- **[Continue.dev](https://docs.gald3r.ai/6/platforms/continue/)** — also searched as Continue — version 5 only
-- **[Cursor](https://docs.gald3r.ai/6/platforms/cursor/)** — also searched as Cursor IDE
-- **[Deep Code CLI](https://docs.gald3r.ai/6/platforms/deepcode/)** — also searched as Deep Code, deepcode-cli
-- **[Devin Desktop](https://docs.gald3r.ai/6/platforms/windsurf/)** — also searched as Windsurf, Cascade IDE
-- **[GitHub Copilot](https://docs.gald3r.ai/6/platforms/copilot/)** — also searched as Copilot, GitHub Copilot CLI
-- **[Google Antigravity](https://docs.gald3r.ai/6/platforms/antigravity/)** — also searched as Antigravity IDE, Antigravity
-- **[Goose](https://docs.gald3r.ai/6/platforms/goose/)** — also searched as Block Goose, Goose AI agent
-- **[Hermes Agent](https://docs.gald3r.ai/6/platforms/hermes/)** — also searched as Nous Hermes Agent, Nous Research Hermes
-- **[JetBrains Junie](https://docs.gald3r.ai/6/platforms/junie/)** — also searched as Junie
-- **[Kilo Code](https://docs.gald3r.ai/6/platforms/kilo-code/)** — also searched as KiloCode
-- **[Kimi Code](https://docs.gald3r.ai/6/platforms/kimi/)** — also searched as Kimi Code CLI, Moonshot Kimi Code, kimi-cli
-- **[Kiro](https://docs.gald3r.ai/6/platforms/kiro/)** — also searched as Kiro IDE, Amazon Kiro
-- **[Kiro CLI](https://docs.gald3r.ai/6/platforms/kiro-cli/)** — also searched as Amazon Q Developer CLI, Q Developer CLI — version 5 only
-- **[Mistral Vibe CLI](https://docs.gald3r.ai/6/platforms/mistral/)** — also searched as mistral-vibe, Mistral Code
-- **[OpenAI Codex](https://docs.gald3r.ai/6/platforms/codex/)** — also searched as Codex CLI, Codex
-- **[OpenClaw](https://docs.gald3r.ai/6/platforms/openclaw/)** — version 5 only
-- **[OpenCode](https://docs.gald3r.ai/6/platforms/opencode/)** — also searched as sst/opencode
-- **[OpenHands](https://docs.gald3r.ai/6/platforms/openhands/)** — also searched as All Hands AI, OpenDevin — version 5 only
-- **[Pi](https://docs.gald3r.ai/6/platforms/pi/)** — also searched as badlogic/pi-mono, Pi coding agent
-- **[Qoder](https://docs.gald3r.ai/6/platforms/qoder/)** — also searched as Alibaba Qoder
-- **[Qwen Code](https://docs.gald3r.ai/6/platforms/qwen/)** — also searched as Alibaba Qwen Code
-- **[Replit Agent](https://docs.gald3r.ai/6/platforms/replit/)** — also searched as Replit — version 5 only
-- **[Roo Code](https://docs.gald3r.ai/6/platforms/roo/)** — also searched as Roo Cline — version 5 only
-- **[SubQ Code](https://docs.gald3r.ai/6/platforms/subq/)** — also searched as SubQ — version 5 only
-- **[Tencent CodeBuddy Code](https://docs.gald3r.ai/6/platforms/codebuddy/)** — also searched as CodeBuddy — version 5 only
-- **[TRAE](https://docs.gald3r.ai/6/platforms/trae/)** — also searched as ByteDance TRAE, TRAE IDE — version 5 only
-- **[Void](https://docs.gald3r.ai/6/platforms/void/)** — also searched as Void IDE — version 5 only
-- **[Warp](https://docs.gald3r.ai/6/platforms/warp/)** — also searched as Warp terminal, Warp Oz
-- **[Xiaomi MiMo-Code](https://docs.gald3r.ai/6/platforms/mimo-code/)** — also searched as MiMo-Code, MiMo Code
-- **[ZCode](https://docs.gald3r.ai/6/platforms/zcode/)** — also searched as Z.ai ZCode, GLM ZCode — version 5 only
-- **[Zed](https://docs.gald3r.ai/6/platforms/zed/)** — also searched as Zed Editor — version 5 only
+- **[Aider](https://gald3r.ai/6/platforms/aider/)** — also searched as aider-chat, Aider AI — version 5 only
+- **[Amp](https://gald3r.ai/6/platforms/amp/)** — also searched as Amp Code, Sourcegraph Amp — version 5 only
+- **[AstrBot](https://gald3r.ai/6/platforms/astrbot/)** — version 5 only
+- **[Augment Code](https://gald3r.ai/6/platforms/augment/)** — also searched as Auggie, Auggie CLI — version 5 only
+- **[Claude Code](https://gald3r.ai/6/platforms/claude/)** — also searched as Claude, Anthropic Claude Code
+- **[Cline](https://gald3r.ai/6/platforms/cline/)**
+- **[Continue.dev](https://gald3r.ai/6/platforms/continue/)** — also searched as Continue — version 5 only
+- **[Cursor](https://gald3r.ai/6/platforms/cursor/)** — also searched as Cursor IDE
+- **[Deep Code CLI](https://gald3r.ai/6/platforms/deepcode/)** — also searched as Deep Code, deepcode-cli
+- **[Devin Desktop](https://gald3r.ai/6/platforms/windsurf/)** — also searched as Windsurf, Cascade IDE
+- **[GitHub Copilot](https://gald3r.ai/6/platforms/copilot/)** — also searched as Copilot, GitHub Copilot CLI
+- **[Google Antigravity](https://gald3r.ai/6/platforms/antigravity/)** — also searched as Antigravity IDE, Antigravity
+- **[Goose](https://gald3r.ai/6/platforms/goose/)** — also searched as Block Goose, Goose AI agent
+- **[Hermes Agent](https://gald3r.ai/6/platforms/hermes/)** — also searched as Nous Hermes Agent, Nous Research Hermes
+- **[JetBrains Junie](https://gald3r.ai/6/platforms/junie/)** — also searched as Junie
+- **[Kilo Code](https://gald3r.ai/6/platforms/kilo-code/)** — also searched as KiloCode
+- **[Kimi Code](https://gald3r.ai/6/platforms/kimi/)** — also searched as Kimi Code CLI, Moonshot Kimi Code, kimi-cli
+- **[Kiro](https://gald3r.ai/6/platforms/kiro/)** — also searched as Kiro IDE, Amazon Kiro
+- **[Kiro CLI](https://gald3r.ai/6/platforms/kiro-cli/)** — also searched as Amazon Q Developer CLI, Q Developer CLI — version 5 only
+- **[Mistral Vibe CLI](https://gald3r.ai/6/platforms/mistral/)** — also searched as mistral-vibe, Mistral Code
+- **[OpenAI Codex](https://gald3r.ai/6/platforms/codex/)** — also searched as Codex CLI, Codex
+- **[OpenClaw](https://gald3r.ai/6/platforms/openclaw/)** — version 5 only
+- **[OpenCode](https://gald3r.ai/6/platforms/opencode/)** — also searched as sst/opencode
+- **[OpenHands](https://gald3r.ai/6/platforms/openhands/)** — also searched as All Hands AI, OpenDevin — version 5 only
+- **[Pi](https://gald3r.ai/6/platforms/pi/)** — also searched as badlogic/pi-mono, Pi coding agent
+- **[Qoder](https://gald3r.ai/6/platforms/qoder/)** — also searched as Alibaba Qoder
+- **[Qwen Code](https://gald3r.ai/6/platforms/qwen/)** — also searched as Alibaba Qwen Code
+- **[Replit Agent](https://gald3r.ai/6/platforms/replit/)** — also searched as Replit — version 5 only
+- **[Roo Code](https://gald3r.ai/6/platforms/roo/)** — also searched as Roo Cline — version 5 only
+- **[SubQ Code](https://gald3r.ai/6/platforms/subq/)** — also searched as SubQ — version 5 only
+- **[Tencent CodeBuddy Code](https://gald3r.ai/6/platforms/codebuddy/)** — also searched as CodeBuddy — version 5 only
+- **[TRAE](https://gald3r.ai/6/platforms/trae/)** — also searched as ByteDance TRAE, TRAE IDE — version 5 only
+- **[Void](https://gald3r.ai/6/platforms/void/)** — also searched as Void IDE — version 5 only
+- **[Warp](https://gald3r.ai/6/platforms/warp/)** — also searched as Warp terminal, Warp Oz
+- **[Xiaomi MiMo-Code](https://gald3r.ai/6/platforms/mimo-code/)** — also searched as MiMo-Code, MiMo Code
+- **[ZCode](https://gald3r.ai/6/platforms/zcode/)** — also searched as Z.ai ZCode, GLM ZCode — version 5 only
+- **[Zed](https://gald3r.ai/6/platforms/zed/)** — also searched as Zed Editor — version 5 only
 
-- **[gald3r](https://docs.gald3r.ai/6/reference/platforms/gald3r/)** — native engine
+- **[gald3r](https://gald3r.ai/6/reference/platforms/gald3r/)** — native engine
 
 <!-- END: gald3r-platform-list -->
 
@@ -259,14 +265,14 @@ autonomous pipelines, and it talks straight to your model backend of choice, loc
 
 | Backend | What it is | Docs |
 |---|---|---|
-| **[Claude Code](https://docs.gald3r.ai/6/platforms/claude/)** | Anthropic's terminal coding agent — `g-go`/`g-go-go` drive it headlessly for autonomous coding | [Platform guide](https://docs.gald3r.ai/6/platforms/claude/) |
-| **[Cursor](https://docs.gald3r.ai/6/platforms/cursor/)** | The `cursor-agent` CLI — same headless autopilot story, one flag away | [Platform guide](https://docs.gald3r.ai/6/platforms/cursor/) |
-| **[Ollama](https://ollama.com)** | Local model runtime — `gald3r init-providers` auto-discovers every model you've pulled | [Provider docs](https://docs.gald3r.ai/6/providers/) |
-| **[LM Studio](https://lmstudio.ai)** | Local model runtime with a GGUF library and its own local server | [Provider docs](https://docs.gald3r.ai/6/providers/) |
-| **[OpenRouter](https://openrouter.ai)** | One API key, every hosted model — `openai_compat`, no adapter needed | [Provider docs](https://docs.gald3r.ai/6/providers/) |
-| **Unsloth Studio** ![NEW](https://img.shields.io/badge/NEW-orange?style=flat-square) | Built-in `unsloth` provider id, bearer-token auth, `localhost:8888/v1` by default — gald3r's first-supporter, day-one integration | [Provider docs](https://docs.gald3r.ai/6/providers/) |
+| **[Claude Code](https://gald3r.ai/6/platforms/claude/)** | Anthropic's terminal coding agent — `g-go`/`g-go-go` drive it headlessly for autonomous coding | [Platform guide](https://gald3r.ai/6/platforms/claude/) |
+| **[Cursor](https://gald3r.ai/6/platforms/cursor/)** | The `cursor-agent` CLI — same headless autopilot story, one flag away | [Platform guide](https://gald3r.ai/6/platforms/cursor/) |
+| **[Ollama](https://ollama.com)** | Local model runtime — `gald3r init-providers` auto-discovers every model you've pulled | [Provider docs](https://gald3r.ai/6/providers/) |
+| **[LM Studio](https://lmstudio.ai)** | Local model runtime with a GGUF library and its own local server | [Provider docs](https://gald3r.ai/6/providers/) |
+| **[OpenRouter](https://openrouter.ai)** | One API key, every hosted model — `openai_compat`, no adapter needed | [Provider docs](https://gald3r.ai/6/providers/) |
+| **Unsloth Studio** ![NEW](https://img.shields.io/badge/NEW-orange?style=flat-square) | Built-in `unsloth` provider id, bearer-token auth, `localhost:8888/v1` by default — gald3r's first-supporter, day-one integration | [Provider docs](https://gald3r.ai/6/providers/) |
 
-Full local + cloud provider setup: **[Models & Providers](https://docs.gald3r.ai/6/providers/)**.
+Full local + cloud provider setup: **[Models & Providers](https://gald3r.ai/6/providers/)**.
 
 ---
 
@@ -335,26 +341,26 @@ One product family, five pieces. ● owns it · ◐ involved in it.
 
 | What you see | In plain terms | gald3r_core (engine) | gald3r_throne (desktop) | world_tree (cloud) | Framework (CRASH) | Longship (agent) | Docs |
 |---|---|---|---|---|---|---|---|
-| **Task, bug & plan tracking** | A shared project board every AI reads and writes | ● owns the verbs + database | ◐ displays it | ◐ syncs it | ◐ defines the format | | [docs](https://docs.gald3r.ai/6/) |
-| **Rules & constraint enforcement** | Always-on behavioral guardrails + your own per-project law | ● owns the checker + `constraint` verbs | | | ● ships the rule packs | | [docs](https://docs.gald3r.ai/6/) |
+| **Task, bug & plan tracking** | A shared project board every AI reads and writes | ● owns the verbs + database | ◐ displays it | ◐ syncs it | ◐ defines the format | | [docs](https://gald3r.ai/6/) |
+| **Rules & constraint enforcement** | Always-on behavioral guardrails + your own per-project law | ● owns the checker + `constraint` verbs | | | ● ships the rule packs | | [docs](https://gald3r.ai/6/) |
 | **22 retained platforms** | Cursor, Claude Code, Codex, Copilot & 18 more, from one binary | ● generates every overlay | | | ● the content itself | | [matrix](PLATFORM_SUPPORT.md) |
-| **Autonomous pipelines** | `g-go` / `g-go-go` — claim, implement, verify, review, unattended | ● owns the orchestration | | | ◐ defines the playbooks | ◐ execution plane | [docs](https://docs.gald3r.ai/6/) |
+| **Autonomous pipelines** | `g-go` / `g-go-go` — claim, implement, verify, review, unattended | ● owns the orchestration | | | ◐ defines the playbooks | ◐ execution plane | [docs](https://gald3r.ai/6/) |
 | **Desktop workbench** | A native GUI over the same brain and engine | | ● owns it | | | | [throne](https://github.com/Gald3r-Labs/gald3r_throne) |
-| **Cross-project coordination** | Projects ask/order/sync with each other (WPAC) | ◐ the client | | ◐ the registry | ● the protocol | | [docs](https://docs.gald3r.ai/6/) |
-| **Live coordination backbone (Valkyrie)** | Agents message you and each other mid-run; the local brain syncs to the cloud | ◐ the `gald3r valk` connector | ◐ its inbox | ● the sync target | ◐ the ledger format | | [docs](https://docs.gald3r.ai/6/) |
-| **Cloud sync & identity** | Multi-device sync and sign-in for teams | ◐ `gald3r valk` client | | ● owns it | | | [docs](https://docs.gald3r.ai/6/) |
-| **Memory & knowledge vault** | Scoped cross-session memory (project/user/client), stash & reload for long runs, Obsidian-compatible vault | ● owns it | | ◐ sync (roadmap) | | | [docs](https://docs.gald3r.ai/6/) |
-| **Personality system** | A startup team of Norse gods voices your agents — Thor on performance, Sindri on craft, Loki on creative breakage | ◐ activation layer | ◐ shows it | | ● the persona packs | | [docs](https://docs.gald3r.ai/6/) |
-| **Skill packs** | Curated capability bundles per project type — install a pack, get its skills locked to it | ● owns `skill-pack` / `skills-lock` | | | ● the bundles | | [docs](https://docs.gald3r.ai/6/) |
-| **Third-party plugins** | Install plugins from any git repo; enable/disable per project | ● owns `gald3r plugin` | | | ◐ SKILL.md format | | [docs](https://docs.gald3r.ai/6/) |
-| **Themed reports** | Status, review, and backlog reports rendered in your chosen theme | ● the render engine | ◐ displays it | | ● theme definitions | | [docs](https://docs.gald3r.ai/6/) |
-| **Workspace-Control** | One control project governs many repos, with guarded member boundaries | ● owns it | | | ◐ the manifest format | | [docs](https://docs.gald3r.ai/6/) |
-| **Experiments framework** | Hypotheses with measurable gates and failure autopsies, tracked like code | ● owns it | | | ◐ the experiment format | | [docs](https://docs.gald3r.ai/6/) |
-| **Generated CRASH reference** | The full user-facing catalog of every command, skill, rule, agent, and hook shipped | ● generates it from source | | | ● the corpus | | [docs](https://docs.gald3r.ai/6/) |
-| **Multi-format output** | The same reports as markdown, HTML, JSON, or TOON — for humans and agents | ● owns it | | | | | [docs](https://docs.gald3r.ai/6/) |
-| **QA, review & security gates** | Deterministic validation that blocks bad state before it lands | ● owns the gates | | | ◐ the hooks that call them | | [docs](https://docs.gald3r.ai/6/) |
-| **Release & code signing** | One tag → signed binaries for all three OSes | ● owns the pipeline | | | | | [docs](https://docs.gald3r.ai/6/) |
-| **MCP server** | Other AI tools query your gald3r brain as MCP tools | ● owns it | | | | | [docs](https://docs.gald3r.ai/6/) |
+| **Cross-project coordination** | Projects ask/order/sync with each other (WPAC) | ◐ the client | | ◐ the registry | ● the protocol | | [docs](https://gald3r.ai/6/) |
+| **Live coordination backbone (Valkyrie)** | Agents message you and each other mid-run; the local brain syncs to the cloud | ◐ the `gald3r valk` connector | ◐ its inbox | ● the sync target | ◐ the ledger format | | [docs](https://gald3r.ai/6/) |
+| **Cloud sync & identity** | Multi-device sync and sign-in for teams | ◐ `gald3r valk` client | | ● owns it | | | [docs](https://gald3r.ai/6/) |
+| **Memory & knowledge vault** | Scoped cross-session memory (project/user/client), stash & reload for long runs, Obsidian-compatible vault | ● owns it | | ◐ sync (roadmap) | | | [docs](https://gald3r.ai/6/) |
+| **Personality system** | A startup team of Norse gods voices your agents — Thor on performance, Sindri on craft, Loki on creative breakage | ◐ activation layer | ◐ shows it | | ● the persona packs | | [docs](https://gald3r.ai/6/) |
+| **Skill packs** | Curated capability bundles per project type — install a pack, get its skills locked to it | ● owns `skill-pack` / `skills-lock` | | | ● the bundles | | [docs](https://gald3r.ai/6/) |
+| **Third-party plugins** | Install plugins from any git repo; enable/disable per project | ● owns `gald3r plugin` | | | ◐ SKILL.md format | | [docs](https://gald3r.ai/6/) |
+| **Themed reports** | Status, review, and backlog reports rendered in your chosen theme | ● the render engine | ◐ displays it | | ● theme definitions | | [docs](https://gald3r.ai/6/) |
+| **Workspace-Control** | One control project governs many repos, with guarded member boundaries | ● owns it | | | ◐ the manifest format | | [docs](https://gald3r.ai/6/) |
+| **Experiments framework** | Hypotheses with measurable gates and failure autopsies, tracked like code | ● owns it | | | ◐ the experiment format | | [docs](https://gald3r.ai/6/) |
+| **Generated CRASH reference** | The full user-facing catalog of every command, skill, rule, agent, and hook shipped | ● generates it from source | | | ● the corpus | | [docs](https://gald3r.ai/6/) |
+| **Multi-format output** | The same reports as markdown, HTML, JSON, or TOON — for humans and agents | ● owns it | | | | | [docs](https://gald3r.ai/6/) |
+| **QA, review & security gates** | Deterministic validation that blocks bad state before it lands | ● owns the gates | | | ◐ the hooks that call them | | [docs](https://gald3r.ai/6/) |
+| **Release & code signing** | One tag → signed binaries for all three OSes | ● owns the pipeline | | | | | [docs](https://gald3r.ai/6/) |
+| **MCP server** | Other AI tools query your gald3r brain as MCP tools | ● owns it | | | | | [docs](https://gald3r.ai/6/) |
 
 `gald3r_core`, `gald3r_throne`, and `gald3r_longship` ship publicly as compiled
 binaries; `world_tree` is private — this repo carries the framework
@@ -392,7 +398,7 @@ always current with your binary version, on **the retained editor platforms**. O
 every tool, no template copies to drift.
 
 - **The engine**: [gald3r_core](https://github.com/Gald3r-Labs/gald3r_core) (releases)
-- **The docs**: [docs.gald3r.ai](https://docs.gald3r.ai/6/)
+- **The docs**: [docs.gald3r.ai](https://gald3r.ai/6/)
 - **The desktop app**: [gald3r_throne](https://github.com/Gald3r-Labs/gald3r_throne)
 - **Contributing**: development happens in the private engine repo — see
   [gald3r_core](https://github.com/Gald3r-Labs/gald3r_core) for the public mirror.

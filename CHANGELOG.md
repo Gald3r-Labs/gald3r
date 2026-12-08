@@ -12,6 +12,54 @@ gald3r uses [Semantic Versioning](https://semver.org/).
 
 ---
 
+## 6.1.182
+
+Gald3r 6.1.182 replaces the withdrawn 6.1.181 release. If you have 6.0.0 or 6.1.181, install 6.1.182 once from the downloads page. Windows users can choose the signed MSI or extract the full portable ZIP into its own folder. From 6.1.182 onward, run `gald3r install update` for a verified command-line update.
+
+Gald3r 6.1.182 links work across repositories, gives Throne a workspace map and lets you verify what reached a shared PostgreSQL board.
+
+### Find a workspace and see how its projects fit together
+
+Open a detected V6 workspace from the Workspaces list, then choose Topology to see its project graph. The Projects menu puts tasks, bugs, to-dos and logs alongside project stats. You can go from the whole workspace to the record that needs attention in the same window.
+
+### Read the handoff on either side
+
+Throne has communications views at both workspace and project level. Follow the work-order traffic between repositories or inspect messages carried by Valkyrie. Email and chat have separate menus and unread counts. The status bar checks connectivity through the host, so it can show a signed-in connection correctly.
+
+### Keep an issue with the team that owns it
+
+A workspace order can link an existing task or bug in a member project. An API team and a desktop team can keep their own records for the same change, with a controller order pointing to both. Intake works even when the member resident is offline. Permanent record IDs help follow the work across project boundaries.
+
+### Check what reached the other machine
+
+The client and World Tree exchange PostgreSQL rows in both directions. Applying a received edit preserves its maintenance timestamp so the edit does not bounce straight back. A live check sent a task from the client and returned a bug from World Tree. Run `gald3r db sync-status --verify` to compare row contents as well as counts.
+
+### Rename a project without losing its place
+
+Preview a project rename with `gald3r db rename-project --name NEW_NAME` from its folder. The plan names the database and workspace records that will change. Applying it writes a verified backup and updates the project identity and affected workspace files. Removing a retired project also starts with a dry run.
+
+### Give a stalled agent a way forward
+
+A reviewer can retry eligible items parked under an earlier attempt limit. An owner-approved retry can reopen the review, while workers cannot lift an upgrade hold by changing the item status twice. Agent tool processes now start in the project directory. A local OpenAI-compatible model can return an empty reply without poisoning the next request with a null message.
+
+### See what an agent can use
+
+Project-agent status puts the worker’s allowed tools beside its credential list. Host status identifies the project and its restart count. Dashboard and timing metrics read the PostgreSQL board, so the figures follow the same work that appears in the project.
+
+### Bring the project history with you
+
+Preview either a V5 SQLite or V6 PostgreSQL project with `gald3r upgrade --dry-run`, then apply with `gald3r upgrade`. The V5 import works on a copy, keeps bug history and avoids starting the host while it copies the board. Use `gald3r upgrade --all` to work through registered projects in sequence.
+
+### Keep existing setup scripts running
+
+An unattended `gald3r setup --sdlc full` assumes a software-development project and prints the assumption. Setup repair retains the recorded project type and workflow. After an upgrade error, the terminal prints how to prepare a local report with `gald3r gfix`. You can read the draft before choosing to send it.
+
+### Update Windows while the host is running
+
+The signed per-user MSI can replace the installed host executable during an upgrade or repair. A host already in memory takes up the new code on its next start. Windows also has a ZIP for manual placement of the programs. The MSI uses the default program and data locations. Save your work and close Throne and editor MCP sessions before upgrading. With those programs open, the installer can roll back with Windows error 1603.
+
+[CLI guide](https://gald3r.ai/6/command-reference/) · [Upgrade instructions](https://gald3r.ai/6/upgrade-from-v5/)
+
 ## [6.0.0](https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.0.0) — December 2, 2026
 
 **V6 lets two people work on the same project board from different machines.** The CLI and Throne use PostgreSQL locally. World Tree shares changes between signed-in members of the same organization. On the public candidate, a Linux user edited a task, a second user received it on a Mac, and the Linux user received the Mac user's reply.
