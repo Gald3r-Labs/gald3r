@@ -1,7 +1,7 @@
 # Upgrade a version 5 project
 
 1. Record your installed v5 tag and installer. Close active agents and back up the project, its hidden project state and its board. Verify the backup opens on a separate machine or isolated copy before switching.
-2. Install the 6.1.182 suite for your system. Start a fresh terminal and run `gald3r --version`. Check the command resolves to the new binary.
+2. Install the 6.1.183 suite for your system. Start a fresh terminal and run `gald3r --version`. Check the command resolves to the new binary.
 3. From the existing project directory run `gald3r upgrade --dry-run`. Read the source board, project identity, proposed database changes and machine switch. Resolve unexpected identities, open writers or unreadable items before proceeding.
 4. Run `gald3r upgrade` interactively. Review the prompts, including any unsaved SQLite changes. Start with one project. Keep the recovery paths printed by the command.
 5. Compare task and bug counts, descriptions, history and attachments with the original. Open the project with Claude Code or Cursor and verify board access. Keep your backup through acceptance.

@@ -12,6 +12,10 @@ gald3r uses [Semantic Versioning](https://semver.org/).
 
 ---
 
+## 6.1.183 — 2026-12-08
+
+Windows MSI upgrades and repairs now preserve running editor MCP connections. Existing sessions keep their working executable while new launches use the replacement. If installation fails, Windows Installer restores the previous CLI and host files.
+
 ## 6.1.182
 
 Gald3r 6.1.182 replaces the withdrawn 6.1.181 release. If you have 6.0.0 or 6.1.181, install 6.1.182 once from the downloads page. Windows users can choose the signed MSI or extract the full portable ZIP into its own folder. From 6.1.182 onward, run `gald3r install update` for a verified command-line update.
