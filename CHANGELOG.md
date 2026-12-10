@@ -16,6 +16,32 @@ gald3r uses [Semantic Versioning](https://semver.org/).
 
 A teammate can clone a single project, sign in with their own work account, and join the board you already use. Each person keeps their own checkout path. Both can see who made a change, even when they work on the same task.
 
+This release also expands Throne. You can open a conversation from a project, find and message a coworker, inspect a resident’s launcher, and manage trusted plugins from the desktop.
+
+### Talk to the people working on a project
+
+In Throne, open a project room from its Project page and read the conversation where the work lives. In Group Chats, choose the company or team, create a channel, read its history and see unread replies. Search the directory to start a direct message with a coworker. If you belong to several companies, the picker keeps the teams in the selected organization visible.
+
+### Find people and manage a company in Throne
+
+Search, sort and filter the Company and Teams views. Open an employee profile from Company, Teams or Users and edit the fields your role permits. Administrators can manage organization profiles, branding and credentials. A permission denial on one World Tree request now leaves your signed-in session intact. Company features require a compatible World Tree deployment and the appropriate permissions.
+
+### See where work is running
+
+Project and workspace pages show recorded work timings. The resident view identifies the parent launcher and the time of the last record, so you can tell which process started a resident and how recent its activity is.
+
+### Manage plugins and connected mail
+
+Throne’s Marketplace can browse, install and update trusted local scripting packages. When a local installation fails late in the copy, the installer preserves the existing package. The mailbox integration adds personal Gmail consent and repairs submission through Gmail and Microsoft Graph for configured accounts.
+
+### Take a break without leaving the session
+
+Throne’s Fidget menu includes a full five-level Turtle Mahjong solitaire board. Ask for a hint and the game announces the positions of both matching tiles. Longship opens terminal games in the current session, and the CLI offers standalone games.
+
+### Install the standalone IDE on Windows
+
+The Windows suite includes the standalone Gald3r IDE again. The MSI installs `gald3r_ide.exe` alongside the other suite programs.
+
 ### Join the existing project
 
 In a fresh clone, run `gald3r setup join PROJECT_UUID --org-id ORGANIZATION_UUID` with your own company sign-in. Ask the project owner for the two UUIDs. You can work on the assigned repository without downloading the entire workspace.

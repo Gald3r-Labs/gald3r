@@ -53,6 +53,8 @@ Join an existing company board with <code>gald3r setup join</code>.</p>
 
 A teammate can clone a single project, sign in with their own work account, and join the board you already use. Each person keeps their own checkout path. Both can see who made a change, even when they work on the same task. For a previously imported checkout, use `gald3r setup join PROJECT_UUID --org-id ORGANIZATION_UUID --reconcile-import`. [Company checkout and recovery guide](https://gald3r.ai/6/cli/ref-setup/).
 
+This release also expands Throne. You can open a conversation from a project, find and message a coworker, inspect a resident’s launcher, and manage trusted plugins from the desktop. [Explore Throne](https://gald3r.ai/throne).
+
 A desktop change needs an API fix. Link the desktop task and the API bug to one workspace order, open the workspace graph in Throne, and follow the handoff from either project’s communications view. On a shared board, use `gald3r db sync-status --verify` to compare the local records with World Tree.
 
 Already using Gald3r? A project rename now previews the changes across your database and workspace files. V5 upgrades carry bug history into PostgreSQL. Windows users can repair or update a running installation with the signed MSI.
