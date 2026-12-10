@@ -12,6 +12,28 @@ gald3r uses [Semantic Versioning](https://semver.org/).
 
 ---
 
+## 6.2.61 — Two checkouts, one company board
+
+A teammate can clone a single project, sign in with their own work account, and join the board you already use. Each person keeps their own checkout path. Both can see who made a change, even when they work on the same task.
+
+### Join the existing project
+
+In a fresh clone, run `gald3r setup join PROJECT_UUID --org-id ORGANIZATION_UUID` with your own company sign-in. Ask the project owner for the two UUIDs. You can work on the assigned repository without downloading the entire workspace.
+
+### Keep work from an earlier import
+
+If an older client already imported this checkout, add `--reconcile-import` to the join command. Gald3r backs up the database and board files, checks them against the original import, and pulls the company board. It stops and identifies a local edit or renamed task file that needs your attention. If the database schema is older, run `gald3r db start`, then retry the join.
+
+### See both sides of an edit
+
+In a two-user test, a developer recovered a 14-task board imported by 6.1.183 in the same checkout and database. Both developers received each other’s changes. When both changed the same title, the first title stayed on the task and the second appeared in a note both could read. Windows task and bug descriptions now also display correctly when Markdown uses CRLF line endings.
+
+### Recover deleted work and upgrade larger workspaces
+
+Use the deleted-item commands to inspect and restore eligible tasks or bugs with their original IDs. Database backups also retain named repository remotes and deletion history. Batch project upgrades skip projects already current and report progress through the remaining projects.
+
+[Downloads and verification](https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.2.61)
+
 ## 6.1.183 — 2026-12-08
 
 Windows MSI upgrades and repairs now preserve running editor MCP connections. Existing sessions keep their working executable while new launches use the replacement. If installation fails, Windows Installer restores the previous CLI and host files.

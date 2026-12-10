@@ -1,6 +1,6 @@
 # Choose your Gald3r integration
 
-Gald3r 6.1.183 runs on Windows x64, Apple silicon Macs and Linux x86-64. Choose the installer for the machine that holds your project, then install a profile for each coding assistant you use there. Your terminal, desktop and editor work from the same project board. [Downloads and processor guide](https://gald3r.ai/download) · [Browse editor integrations](https://gald3r.ai/platforms)
+Gald3r 6.2.61 runs on Windows x64, Apple silicon Macs and Linux x86-64. Choose the installer for the machine that holds your project, then install a profile for each coding assistant you use there. Your terminal, desktop and editor work from the same project board. [Downloads and processor guide](https://gald3r.ai/download) · [Browse editor integrations](https://gald3r.ai/platforms)
 
 ## Start with the editor you use
 
@@ -77,4 +77,3 @@ Run setup once for a new project. To connect another editor to an existing board
 | MCP | Call board tools through the Model Context Protocol. The engine tier shows how the profile reaches Gald3r. |
 
 For exact installation details and current limits, open the platform name in the table. [Browse setup guides and compare capabilities](https://gald3r.ai/platforms)
-

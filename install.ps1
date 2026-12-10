@@ -1,6 +1,6 @@
 $ErrorActionPreference = 'Stop'
 if ([Runtime.InteropServices.RuntimeInformation]::OSArchitecture -ne 'X64') { throw 'Windows x64 is required.' }
-$tag = 'v6.1.183'
+$tag = 'v6.2.61'
 $base = "https://github.com/Gald3r-Labs/gald3r/releases/download/$tag"
 $msi = "gald3r-$($tag.Substring(1))-windows-amd64.msi"
 
