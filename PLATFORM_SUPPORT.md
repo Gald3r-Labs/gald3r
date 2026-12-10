@@ -1,6 +1,6 @@
 # Choose your Gald3r integration
 
-Gald3r 6.2.61 runs on Windows x64, Apple silicon Macs and Linux x86-64. Choose the installer for the machine that holds your project, then install a profile for each coding assistant you use there. Your terminal, desktop and editor work from the same project board. [Downloads and processor guide](https://gald3r.ai/download) · [Browse editor integrations](https://gald3r.ai/platforms)
+Gald3r 6.3.7 runs on Windows x64, Apple silicon Macs and Linux x86-64. Choose the installer for the machine that holds your project, then install a profile for each coding assistant you use there. Your terminal, desktop and editor work from the same project board. [Downloads and processor guide](https://gald3r.ai/download) · [Browse editor integrations](https://gald3r.ai/platforms)
 
 ## Start with the editor you use
 

@@ -12,6 +12,18 @@ gald3r uses [Semantic Versioning](https://semver.org/).
 
 ---
 
+## 6.3.7
+
+### Upgrade an imported project at work
+
+An existing checkout already imported into PostgreSQL can now run `gald3r upgrade` even when its company has no World Tree board for that project. The same fix applies to `gald3r upgrade --all`. You can keep the original SQLite files in place. Company synchronization becomes available after the project joins its company board.
+
+### Desktop and terminal
+
+- Throne adds personal topic choices, editable Company records and a choice of Mahjong tile faces. Company synchronization uses the updated World Tree service and the signed-in user's permissions.
+- Longship includes the reviewed Codex Lite and Claude Lite changes.
+- The Windows package includes the native Markdown editor with its own window and reading-width control. The macOS package places Throne where Finder and the CLI can launch it.
+
 ## 6.2.61 — Two checkouts, one company board
 
 A teammate can clone a single project, sign in with their own work account, and join the board you already use. Each person keeps their own checkout path. Both can see who made a change, even when they work on the same task.
