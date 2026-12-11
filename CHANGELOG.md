@@ -12,6 +12,10 @@ gald3r uses [Semantic Versioning](https://semver.org/).
 
 ---
 
+## 6.3.8
+
+Fix a local project upgrade that could incorrectly request a company join when the machine database had pending migrations. The fix covers single-project and batch upgrades and preserves checkout identity checks.
+
 ## 6.3.7
 
 ### Upgrade an imported project at work
