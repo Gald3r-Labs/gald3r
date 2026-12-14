@@ -12,9 +12,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.4.14"><img src="https://img.shields.io/github/v/release/Gald3r-Labs/gald3r?label=version&color=blue" alt="latest gald3r version" /></a>
+  <a href="https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.4.25"><img src="https://img.shields.io/github/v/release/Gald3r-Labs/gald3r?label=version&color=blue" alt="latest gald3r version" /></a>
   <a href="https://github.com/Gald3r-Labs/gald3r_core"><img src="https://img.shields.io/badge/engine-gald3r__core-6f42c1" alt="engine" /></a>
-  <a href="https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.4.14"><img src="https://img.shields.io/badge/OS-Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-informational" alt="Windows, macOS, Linux" /></a>
+  <a href="https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.4.25"><img src="https://img.shields.io/badge/OS-Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-informational" alt="Windows, macOS, Linux" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-FSL--1.1--Apache-green" alt="license" /></a>
 </p>
 
@@ -24,7 +24,7 @@
   <a href="PLATFORM_SUPPORT.md">Platform support</a>
 </p>
 
-<p align="center"><strong>Gald3r 6.4.14</strong><br />
+<p align="center"><strong>Gald3r 6.4.25</strong><br />
 Install the Windows suite with the signed MSI, or download the Apple silicon macOS package or Linux x64 archive.
 Upgrade an imported project locally with <code>gald3r upgrade</code>. Join its company board when you are ready to sync.</p>
 
@@ -33,15 +33,15 @@ Upgrade an imported project locally with <code>gald3r upgrade</code>. Join its c
 <h3 align="center">⬇️ &nbsp;Get gald3r</h3>
 
 <p align="center">
-  <a href="https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.4.14"><img src="https://img.shields.io/badge/DOWNLOAD%20HERE-v6.4.14-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Download gald3r - version 6.4.14" /></a>
+  <a href="https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.4.25"><img src="https://img.shields.io/badge/DOWNLOAD%20HERE-v6.4.25-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Download gald3r - version 6.4.25" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Gald3r-Labs/gald3r/releases/download/v6.4.14/gald3r-6.4.14-windows-amd64.msi"><img src="https://img.shields.io/badge/Windows-MSI%20installer-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Download gald3r for Windows" /></a>
+  <a href="https://github.com/Gald3r-Labs/gald3r/releases/download/v6.4.25/gald3r-6.4.25-windows-amd64.msi"><img src="https://img.shields.io/badge/Windows-MSI%20installer-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Download gald3r for Windows" /></a>
   &nbsp;
-  <a href="https://github.com/Gald3r-Labs/gald3r/releases/download/v6.4.14/gald3r-6.4.14-darwin-arm64.pkg"><img src="https://img.shields.io/badge/macOS-.pkg%20installer-111111?style=for-the-badge&logo=apple&logoColor=white" alt="Download gald3r for macOS" /></a>
+  <a href="https://github.com/Gald3r-Labs/gald3r/releases/download/v6.4.25/gald3r-6.4.25-darwin-arm64.pkg"><img src="https://img.shields.io/badge/macOS-.pkg%20installer-111111?style=for-the-badge&logo=apple&logoColor=white" alt="Download gald3r for macOS" /></a>
   &nbsp;
-  <a href="https://github.com/Gald3r-Labs/gald3r/releases/download/v6.4.14/gald3r-6.4.14-linux-amd64.tar.gz"><img src="https://img.shields.io/badge/Linux-.tar.gz-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Download gald3r for Linux" /></a>
+  <a href="https://github.com/Gald3r-Labs/gald3r/releases/download/v6.4.25/gald3r-6.4.25-linux-amd64.tar.gz"><img src="https://img.shields.io/badge/Linux-.tar.gz-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Download gald3r for Linux" /></a>
 </p>
 
 <p align="center">
@@ -49,9 +49,11 @@ Upgrade an imported project locally with <code>gald3r upgrade</code>. Join its c
 </p>
 
 
-## Inside Gald3r 6.4.14
+## Inside Gald3r 6.4.25
 
-Name your AI sources and accounts once, then choose which one a run uses. The command line (`gald3r config agent profile create`, `list`, `select`, `resolve`), Throne (Projects, Project Config, Agent Config) and Gald3r World Tree read the same names. Gald3r never picks a model for you: nothing is chosen by default. **After upgrading from 6.3.8, choose a worker account once:** a project with no worker provider and model configured is no longer given a built-in default, and starting a coding or review worker is refused with a message that names the fix. This release also repairs ways an upgrade could stop (a version 5 project's log import, an upgrade step that stopped responding), fixes large replies and the streamed answers of Gald3r's local MCP service, lightens the load that Gald3r clients put on Gald3r World Tree, brings the Gald3r Markdown window to macOS and Linux, and lets Longship show the conversation while a turn is running. Preview any project upgrade from its original checkout with `gald3r upgrade --dry-run`. The full story is in the [6.4.14 release notes](https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.4.14).
+**Choose what agents can pick up.** Open Task Approvals or Bug Approvals in Throne, expand an item and approve the work you want to run. Tasks are ranked by value and bugs by severity. Use `gald3r status` to see approved and unapproved counts.
+
+**After upgrading, existing and new items start unapproved.** Current claims continue. Upgrade every client that shares your board before resuming automation. See the [6.4.25 release notes](https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.4.25) for setup and sync requirements.
 
 [Explore the complete changelog](CHANGELOG.md) · [Find your app](https://gald3r.ai/apps/)
 
@@ -122,16 +124,16 @@ Worktrees are leaner: disposable checkouts no longer rebuild code graphs by defa
 <!-- BEGIN: gald3r-downloads -->
 ## Downloads
 
-**gald3r 6.4.14 — choose the download for your computer.**
+**gald3r 6.4.25 — choose the download for your computer.**
 
-On Windows, open the signed MSI. The ZIP is also available for portable use. [Download the v6.4.14 checksum manifest](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.4.14/SHA256SUMS).
+On Windows, open the signed MSI. The ZIP is also available for portable use. [Download the v6.4.25 checksum manifest](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.4.25/SHA256SUMS).
 
 | System | File | SHA-256 |
 |---|---|---|
-| Windows x64 portable ZIP | [gald3r-6.4.14-windows-amd64.zip](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.4.14/gald3r-6.4.14-windows-amd64.zip) | <!-- sha256 gald3r-6.4.14-windows-amd64.zip -->`0f47f3715faefbbd9d0af67806827b64eec7370f5a4abc0aeb4a2d042d7088ef`<!-- /sha256 --> |
-| Windows x64 installer | [gald3r-6.4.14-windows-amd64.msi](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.4.14/gald3r-6.4.14-windows-amd64.msi) | <!-- sha256 gald3r-6.4.14-windows-amd64.msi -->`1ea4f61ea47648858593c7af8966bff657c8712779cf03bd925b79859f2d2b9c`<!-- /sha256 --> |
-| macOS on Apple Silicon | [gald3r-6.4.14-darwin-arm64.pkg](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.4.14/gald3r-6.4.14-darwin-arm64.pkg) | <!-- sha256 gald3r-6.4.14-darwin-arm64.pkg -->`b75905688598351b3f3b9781b10daf0bc8b8b2a7f594e23ac0286752cfba677d`<!-- /sha256 --> |
-| Linux x86-64 | [gald3r-6.4.14-linux-amd64.tar.gz](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.4.14/gald3r-6.4.14-linux-amd64.tar.gz) | <!-- sha256 gald3r-6.4.14-linux-amd64.tar.gz -->`bb150bc01af97f1a16ba9b6255cc152109da3296e8be0dc2cf68b7dd852d3c58`<!-- /sha256 --> |
+| Windows x64 portable ZIP | [gald3r-6.4.25-windows-amd64.zip](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.4.25/gald3r-6.4.25-windows-amd64.zip) | <!-- sha256 gald3r-6.4.25-windows-amd64.zip -->See manifest<!-- /sha256 --> |
+| Windows x64 installer | [gald3r-6.4.25-windows-amd64.msi](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.4.25/gald3r-6.4.25-windows-amd64.msi) | <!-- sha256 gald3r-6.4.25-windows-amd64.msi -->See manifest<!-- /sha256 --> |
+| macOS on Apple Silicon | [gald3r-6.4.25-darwin-arm64.pkg](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.4.25/gald3r-6.4.25-darwin-arm64.pkg) | <!-- sha256 gald3r-6.4.25-darwin-arm64.pkg -->See manifest<!-- /sha256 --> |
+| Linux x86-64 | [gald3r-6.4.25-linux-amd64.tar.gz](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.4.25/gald3r-6.4.25-linux-amd64.tar.gz) | <!-- sha256 gald3r-6.4.25-linux-amd64.tar.gz -->See manifest<!-- /sha256 --> |
 
 ### Before installing
 

@@ -12,6 +12,33 @@ gald3r uses [Semantic Versioning](https://semver.org/).
 
 ---
 
+## 6.4.25
+
+### Choose what agents can pick up
+
+Tasks and bugs now need approval before an agent picks them up. After you upgrade, both existing and new items start unapproved. Current claims continue. Your team can approve the next few items without sorting the entire backlog first.
+
+In Gald3r Throne, open a project and choose **Task approvals** or **Bug approvals**. Tasks appear in descending order of value and bugs in descending order of severity. Select a row to see the details, then select it again to collapse it.
+
+- **Approve** makes the item eligible for the next pickup. Dependencies, holds and the other eligibility checks still apply.
+- **Deny** clears approval and leaves the item on the board. It does not end a current claim.
+- **Pause**, **Cancel** and **Delete** ask for confirmation. Cancel and Delete keep history. These actions are unavailable during an active claim.
+- **Independent AI analysis** requests a separate assessment from the project agent. It can use model resources. It does not approve the item or start a fix.
+
+Run `gald3r status` to see approved and unapproved open tasks and bugs separately. The task and bug lists also show approval. When no task is ready, `gald3r task next` distinguishes tasks awaiting approval from tasks gated by their title. If your work queue is empty after upgrading, check approvals before changing priorities or removing dependencies.
+
+### Clearer worker profile guidance
+
+If you run a profile command outside a project, Gald3r now explains how to select a project. If your selected account profile requires the headless worker loop, the coding command names the profile and shows the command to use. The selected workflow and approval checks still apply.
+
+### Coordinate the upgrade
+
+Update every client that shares the board before resuming automated work. Older clients cannot enforce the approval rule locally. Native PostgreSQL sync requires a matching World Tree upgrade. If sync asks for an update, keep your local work and check both versions.
+
+[Release notes and downloads](https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.4.25)
+
+---
+
 ## 6.4.14
 
 ### Choose which AI account runs your work
