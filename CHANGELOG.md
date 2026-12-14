@@ -16,20 +16,20 @@ gald3r uses [Semantic Versioning](https://semver.org/).
 
 ### Choose which AI account runs your work
 
-Name your AI sources and accounts once, then choose which one a run uses. The command line, Throne and your company server read the same names. Gald3r never picks a model for you: nothing is chosen by default.
+Name your AI sources and accounts once, then choose which one a run uses. The command line, Throne and Gald3r World Tree read the same names. Gald3r never picks a model for you: nothing is chosen by default.
 
 After upgrading from 6.3.8, choose a worker account once. A project with no worker provider and model configured is no longer given a built-in default, and starting a coding or review worker is refused with a message that names the fix. Create and select an account with `gald3r config agent profile create` and `gald3r config agent profile select`, or set the provider and model in the project's `AGENT_CONFIG.md`.
 
-A coding worker that `gald3r go-code` runs through Gald3r's own agent loop can only list, read and write inside its own worktree. Workers run by an external program such as Claude Code or Codex, and launches by other commands, are not confined by Gald3r in this release.
+Workers that `gald3r go-code` runs through Gald3r's own agent loop are now confined to their worktree: they can only list, read and write inside it, and if Gald3r cannot set that up the worker is not started and you are told why. Workers run by an external program such as Claude Code or Codex, and launches by other commands, run with your normal access, as before; extending confinement to them is in progress.
 
 ### Upgrades
 
-A version 5 project's upgrade could stop at the step that imports its logs ("JSON cannot hold BLOB values") when the old log database held binary data. The logs are now imported, bad bytes are replaced and every row is kept. An upgrade step that stops responding is now stopped with a message; press Ctrl-C to end it. After a project is upgraded, 6.3.8 refuses to open its database: restore the backup the upgrade took to go back. Right after an upgrade, `gald3r validate` can report fixable items for tasks in the paused, cancelled or consolidated folders; the board itself is correct.
+A version 5 project's upgrade could stop at the step that imports its logs ("JSON cannot hold BLOB values") when the old log database held binary data. The logs are now imported, bad bytes are replaced and every row is kept. An upgrade step that stops responding is now stopped with a message; press Ctrl-C to end it. Upgrading a project is one-way. The upgrade backs up your database first; to return to 6.3.8 on that project, restore that backup. 6.3.8 will not open an upgraded database, and some 6.3.8 commands wrongly tell you to run `gald3r upgrade`: ignore that and restore the backup. Right after an upgrade, `gald3r validate` may list items (exit code 1) for tasks in the paused, cancelled or consolidated folders. Your board is correct and nothing needs doing; this is being fixed.
 
-### Editors, company server, desktop
+### Editors, Gald3r World Tree, desktop
 
 - A reply of up to 16 MiB arrives whole through the stdio bridge; a larger reply fails with a message that names the limit. The local MCP service answers one JSON reply per request over HTTP and offers an authenticated event stream.
-- The background connector asks the company server every 60 seconds with a per-project offset and backs off on errors, instead of every ten seconds, so a busy server is less likely to slow or time out sync.
+- The background connector asks Gald3r World Tree every 60 seconds with a per-project offset and backs off on errors, instead of every ten seconds, so a busy Gald3r World Tree is less likely to slow or time out sync.
 - Gald3r Markdown opens documents in its own window on Windows, macOS (Apple silicon) and Linux, and remembers your reading width.
 - Longship shows the conversation while a turn is running.
 - A new always-on rule, desktop platform parity, asks for evidence from Windows, macOS and Linux before a feature is called supported or tested on the desktop.
