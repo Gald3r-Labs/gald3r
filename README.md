@@ -128,10 +128,10 @@ On Windows, open the signed MSI. The ZIP is also available for portable use. [Do
 
 | System | File | SHA-256 |
 |---|---|---|
-| Windows x64 portable ZIP | [gald3r-6.4.14-windows-amd64.zip](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.4.14/gald3r-6.4.14-windows-amd64.zip) | <!-- sha256 gald3r-6.4.14-windows-amd64.zip -->See manifest<!-- /sha256 --> |
-| Windows x64 installer | [gald3r-6.4.14-windows-amd64.msi](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.4.14/gald3r-6.4.14-windows-amd64.msi) | <!-- sha256 gald3r-6.4.14-windows-amd64.msi -->See manifest<!-- /sha256 --> |
-| macOS on Apple Silicon | [gald3r-6.4.14-darwin-arm64.pkg](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.4.14/gald3r-6.4.14-darwin-arm64.pkg) | <!-- sha256 gald3r-6.4.14-darwin-arm64.pkg -->See manifest<!-- /sha256 --> |
-| Linux x86-64 | [gald3r-6.4.14-linux-amd64.tar.gz](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.4.14/gald3r-6.4.14-linux-amd64.tar.gz) | <!-- sha256 gald3r-6.4.14-linux-amd64.tar.gz -->See manifest<!-- /sha256 --> |
+| Windows x64 portable ZIP | [gald3r-6.4.14-windows-amd64.zip](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.4.14/gald3r-6.4.14-windows-amd64.zip) | <!-- sha256 gald3r-6.4.14-windows-amd64.zip -->`0f47f3715faefbbd9d0af67806827b64eec7370f5a4abc0aeb4a2d042d7088ef`<!-- /sha256 --> |
+| Windows x64 installer | [gald3r-6.4.14-windows-amd64.msi](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.4.14/gald3r-6.4.14-windows-amd64.msi) | <!-- sha256 gald3r-6.4.14-windows-amd64.msi -->`1ea4f61ea47648858593c7af8966bff657c8712779cf03bd925b79859f2d2b9c`<!-- /sha256 --> |
+| macOS on Apple Silicon | [gald3r-6.4.14-darwin-arm64.pkg](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.4.14/gald3r-6.4.14-darwin-arm64.pkg) | <!-- sha256 gald3r-6.4.14-darwin-arm64.pkg -->`b75905688598351b3f3b9781b10daf0bc8b8b2a7f594e23ac0286752cfba677d`<!-- /sha256 --> |
+| Linux x86-64 | [gald3r-6.4.14-linux-amd64.tar.gz](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.4.14/gald3r-6.4.14-linux-amd64.tar.gz) | <!-- sha256 gald3r-6.4.14-linux-amd64.tar.gz -->`bb150bc01af97f1a16ba9b6255cc152109da3296e8be0dc2cf68b7dd852d3c58`<!-- /sha256 --> |
 
 ### Before installing
 
