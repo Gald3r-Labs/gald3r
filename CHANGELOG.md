@@ -12,6 +12,38 @@ gald3r uses [Semantic Versioning](https://semver.org/).
 
 ---
 
+## 6.4.36
+
+### Review work across a workspace
+
+In Throne, review tasks and bugs together by project, subsystem or feature. Items without a group remain visible. A group has its own approval state. Approving the group leaves individual tasks and bugs unchanged, including items added later.
+
+To approve several items at once, preview the selection and confirm the exact items you want. Gald3r rechecks the project, group membership and item revision before applying a decision. A single item can appear in several groups and receives only one decision. Approval alone does not launch a worker.
+
+### Choose different workers for different roles
+
+A named profile can use a different runner, model source or credential reference for each role. For example, a team can use a local model for one role and a hosted account for another. Roles without an override use the profile settings. Company and team restrictions still apply.
+
+Run `gald3r config agent profile create --help` or `gald3r config agent profile update --help` for the new `--role-runner`, `--role-source` and `--role-credential` flags. Supply a credential reference, never the secret itself.
+
+### Start work and recover interrupted runs
+
+On Windows, when the selected profile uses Claude, `gald3r go-code TASK` without a model override hands the request to the project's agent and starts it if needed. The command returns an instruction ID. Run `gald3r project-agent status` to follow progress. A successful handoff means the request was submitted, and the work still needs to finish.
+
+If a worker stops before handing off its changes, the recovery instructions now identify the owning project. A board sync refusal distinguishes a checkout that needs `gald3r setup join` from an expired or missing sign-in.
+
+### Inspect task relationships
+
+Run `gald3r task show` with a task ID, or use `gald3r task list --json`, to see the parent epic and its children. The CLI now reports an assigned epic correctly and refuses an overlong subsystem name before saving it.
+
+### Coordinate your upgrade
+
+Update the clients that share a board together. Gald3r World Tree and the desktop clients need compatible sync rules for group approvals and membership links. Preserve your local work if sync asks for an upgrade.
+
+[Release notes and downloads](https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.4.36)
+
+---
+
 ## 6.4.25
 
 ### Choose what agents can pick up
