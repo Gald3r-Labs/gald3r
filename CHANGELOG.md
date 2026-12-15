@@ -32,6 +32,8 @@ The Company menu can recover after a temporary membership lookup failure. Signed
 
 Link tasks and bugs to GitHub or Gitea pull requests. Configure the destination and grant push permission before publishing a branch. The review follows the exact commit. A failed review keeps the same pull request open for corrections. Missing credentials or a missing remote leave local work available.
 
+Use `gald3r pr list` to inspect local records. To reconcile a pull request on `origin`, run `gald3r pr sync task ID` or `gald3r pr sync bug ID` with the item number. The command respects the current session’s push permission.
+
 ### Coordinate your upgrade
 
 Upgrade clients together before resuming synchronization. This release adds pull request records to the synchronized board. Earlier clients must upgrade before native board synchronization can resume.

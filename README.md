@@ -55,7 +55,7 @@ Upgrade an imported project locally with <code>gald3r upgrade</code>. Join its c
 
 **Review the work you want to approve.** In Throne, combine workspace, project, feature and subsystem filters. Expand a task or bug to review its prerequisites and controller tracker. Each approval is a separate decision.
 
-**Connect work to pull requests.** Link tasks and bugs to GitHub or Gitea pull requests. Review the exact commit and keep corrections on the same pull request.
+**Connect work to pull requests.** Link tasks and bugs to GitHub or Gitea pull requests. Run `gald3r pr list` to see recorded pull requests. See the [pull request commands](https://gald3r.ai/6/cli/ref-pr/) for synchronization options.
 
 **Upgrade clients together before resuming board sync.** Synchronized boards now include pull request records. Earlier clients need an upgrade to resume native sync. See the [6.5.26 release notes](https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.5.26).
 
