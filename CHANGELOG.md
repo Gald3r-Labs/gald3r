@@ -12,6 +12,34 @@ gald3r uses [Semantic Versioning](https://semver.org/).
 
 ---
 
+## 6.5.26
+
+### Work with several Markdown documents
+
+Use tabs, the folder explorer and the heading outline to move between documents. The next file replaces a preview until you edit it or mark it as a favorite. Recently viewed, edited and closed files have separate lists. When a file changes on disk, the toolbar lets you reload it and warns before discarding edits.
+
+Edit with the formatting ribbon or keep the source beside its preview in Split mode. Read mode displays supported HTML and local images from the document folder. Supported remote badges load only when you ask. Printing leaves out the outline, and HTML exports keep its navigation links.
+
+### Read and review work in Throne
+
+Open Markdown in Read mode and choose Edit or Split where you have permission. Save your custom reading colors for Markdown on this device. Reading width stays independent. Sharing a palette across devices requires an eligible sign-in. Team and company access requires a current permission check.
+
+Open Approvals to filter by project, workspace, feature and subsystem together. Expand an item to inspect and approve its controller tracker or prerequisites separately. A prerequisite can still block work until it is completed. History filters can include released work without making it eligible for bulk approval.
+
+The Company menu can recover after a temporary membership lookup failure. Signed-in users can open the release page from the update notice beside the installed version.
+
+### Connect work to pull requests
+
+Link tasks and bugs to GitHub or Gitea pull requests. Configure the destination and grant push permission before publishing a branch. The review follows the exact commit. A failed review keeps the same pull request open for corrections. Missing credentials or a missing remote leave local work available.
+
+### Coordinate your upgrade
+
+Upgrade clients together before resuming synchronization. This release adds pull request records to the synchronized board. Earlier clients must upgrade before native board synchronization can resume.
+
+[Release notes and downloads](https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.5.26)
+
+---
+
 ## 6.4.36
 
 ### Review work across a workspace
