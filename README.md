@@ -138,12 +138,12 @@ Worktrees are leaner: disposable checkouts no longer rebuild code graphs by defa
 
 On Windows, open the signed MSI. For a portable installation, extract the full Windows ZIP into its own folder and keep its files together. [Download the v6.5.52 checksum manifest](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.5.52/SHA256SUMS).
 
-| System | File | SHA-256 |
-|---|---|---|
-| Windows x64 portable ZIP | [gald3r-6.5.52-windows-amd64.zip](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.5.52/gald3r-6.5.52-windows-amd64.zip) | <!-- sha256 gald3r-6.5.52-windows-amd64.zip -->See manifest<!-- /sha256 --> |
-| Windows x64 installer | [gald3r-6.5.52-windows-amd64.msi](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.5.52/gald3r-6.5.52-windows-amd64.msi) | <!-- sha256 gald3r-6.5.52-windows-amd64.msi -->See manifest<!-- /sha256 --> |
-| macOS on Apple Silicon | [gald3r-6.5.52-darwin-arm64.pkg](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.5.52/gald3r-6.5.52-darwin-arm64.pkg) | <!-- sha256 gald3r-6.5.52-darwin-arm64.pkg -->See manifest<!-- /sha256 --> |
-| Linux x86-64 | [gald3r-6.5.52-linux-amd64.tar.gz](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.5.52/gald3r-6.5.52-linux-amd64.tar.gz) | <!-- sha256 gald3r-6.5.52-linux-amd64.tar.gz -->See manifest<!-- /sha256 --> |
+| System | File | Size (bytes) | SHA-256 |
+|---|---|---:|---|
+| Windows x64 portable ZIP | [gald3r-6.5.52-windows-amd64.zip](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.5.52/gald3r-6.5.52-windows-amd64.zip) | 618,650,778 | <!-- sha256 gald3r-6.5.52-windows-amd64.zip -->`08bf0b3524f836bcb905c7f23e0243ada1c166bae868ad6749cad2a414950463`<!-- /sha256 --> |
+| Windows x64 installer | [gald3r-6.5.52-windows-amd64.msi](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.5.52/gald3r-6.5.52-windows-amd64.msi) | 554,774,528 | <!-- sha256 gald3r-6.5.52-windows-amd64.msi -->`740639e38f8b6e0a8fa93d6d52fc41c3ee60d5af6591e4efe4a8cdaf89d94a89`<!-- /sha256 --> |
+| macOS on Apple Silicon | [gald3r-6.5.52-darwin-arm64.pkg](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.5.52/gald3r-6.5.52-darwin-arm64.pkg) | 604,338,253 | <!-- sha256 gald3r-6.5.52-darwin-arm64.pkg -->`1c16c79df26694c7285cea012359e37d7aec1413d85d56990aec42a18046930b`<!-- /sha256 --> |
+| Linux x86-64 | [gald3r-6.5.52-linux-amd64.tar.gz](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.5.52/gald3r-6.5.52-linux-amd64.tar.gz) | 573,272,969 | <!-- sha256 gald3r-6.5.52-linux-amd64.tar.gz -->`a742d71b28eea20eb4419f827b05eee1c72745282a4187b96ae1e2e4c644b3fe`<!-- /sha256 --> |
 
 ### Before installing
 
