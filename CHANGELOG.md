@@ -12,6 +12,36 @@ gald3r uses [Semantic Versioning](https://semver.org/).
 
 ---
 
+## 6.5.52
+
+### Review the tests that matter
+
+The Full workflow asks the coder to name the tests that cover a change and report what ran. When a Go test fails, the review gate can rerun that case in isolation and compare it with the current target branch. This helps distinguish an existing failure from one introduced by the change.
+
+### Keep review attempts accountable
+
+A failed review counts toward a project's retry limit. If the reviewer cannot finish or the outcome cannot be recorded, resolve that interruption before starting another coding round. The owner can authorize a further attempt on a parked item.
+
+### Check approvals against current requirements
+
+Acceptance checks use the current ordered checklist in PostgreSQL, including when the project file has yet to be generated. A previously saved checklist cannot authorize a new owner-only condition. Use `gald3r task ac-check --help` to see how to prepare an approval request.
+
+### Track work through release
+
+When you approve a review in a Git project on PostgreSQL, supply the full commit you reviewed with `--reviewed-sha` unless the review already records that commit. If the change has yet to reach the integration branch and its required remote, it stays in Merge Wait.
+
+After integration, use `gald3r task land ID` or `gald3r bug land ID` to check the existing review. These commands verify the change without pushing or merging it. Release counts use evidence from the selected commits.
+
+### Coordinate your upgrade
+
+Upgrades warn about older launchd and systemd jobs that can conflict with the machine host. The scheduler can resume at a future scheduled time when it verifies that the previous owner exited. Check host status for any remaining held jobs and the reason they are waiting.
+
+Keep a database backup. The native synchronization level is unchanged from 6.5.26. Upgrade each client to apply the new review and landing rules on its local board.
+
+[Release notes and downloads](https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.5.52)
+
+---
+
 ## 6.5.26
 
 ### Work with several Markdown documents
