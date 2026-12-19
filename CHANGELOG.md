@@ -12,6 +12,28 @@ gald3r uses [Semantic Versioning](https://semver.org/).
 
 ---
 
+## 6.5.107
+
+### Find work in Full
+
+The slash commands `/g-go-code` and `/g-go-review` can find eligible tasks and bugs in the current project without an ID. Use `--dir <project-root>` for another project or specify one record with `tasks <id>` or `bugs <id>`.
+
+### Set spending limits before a worker starts
+
+In Throne, set token and USD limits for an item, repository or day. Scheduled work and **Run now** check the available budget before queueing and again before launch. The spending view separates reserved amounts from committed charges.
+
+Some providers report usage only after the job finishes. **Approve once** accepts the risk of exceeding the remaining budget for that job and route. It does not impose a live cutoff. Spending approvals stay on the installation that granted them.
+
+### Resume work and review approvals
+
+Gald3r checks that a checkout belongs to the active attempt before resuming it. A worker waiting for spending approval no longer triggers a false exit alert. In Throne, select individual approvals or all filtered results, review the selection and refresh any record that has changed.
+
+### Preserve project edits during upgrades
+
+On Windows, v5 import and project backup leave the active upgrade lock in place without trying to read it. An upgrade retry tells you where protected edits were kept. A refresh preserves your text above an unchanged, verified Gald3r block in `GALD3R.md`. Changes inside the block still require review. Resident upgrades check the destination of linked installation folders.
+
+Back up the database before upgrading. From the original checkout, preview with `gald3r upgrade --dry-run`, then run `gald3r upgrade`. Check the board and spending settings before restarting scheduled workers.
+
 ## 6.5.52
 
 ### Review the tests that matter

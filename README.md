@@ -12,9 +12,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.5.52"><img src="https://img.shields.io/github/v/release/Gald3r-Labs/gald3r?label=version&color=blue" alt="latest gald3r version" /></a>
+  <a href="https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.5.107"><img src="https://img.shields.io/github/v/release/Gald3r-Labs/gald3r?label=version&color=blue" alt="latest gald3r version" /></a>
   <a href="https://github.com/Gald3r-Labs/gald3r_core"><img src="https://img.shields.io/badge/engine-gald3r__core-6f42c1" alt="engine" /></a>
-  <a href="https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.5.52"><img src="https://img.shields.io/badge/OS-Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-informational" alt="Windows, macOS, Linux" /></a>
+  <a href="https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.5.107"><img src="https://img.shields.io/badge/OS-Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-informational" alt="Windows, macOS, Linux" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-FSL--1.1--Apache-green" alt="license" /></a>
 </p>
 
@@ -24,7 +24,7 @@
   <a href="PLATFORM_SUPPORT.md">Platform support</a>
 </p>
 
-<p align="center"><strong>Gald3r 6.5.52</strong><br />
+<p align="center"><strong>Gald3r 6.5.107</strong><br />
 Install the Windows suite with the signed MSI, or download the Apple silicon macOS package or Linux x64 archive.
 Upgrade an imported project locally with <code>gald3r upgrade</code>. Join its company board when you are ready to sync.</p>
 
@@ -33,15 +33,15 @@ Upgrade an imported project locally with <code>gald3r upgrade</code>. Join its c
 <h3 align="center">⬇️ &nbsp;Get gald3r</h3>
 
 <p align="center">
-  <a href="https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.5.52"><img src="https://img.shields.io/badge/DOWNLOAD%20HERE-v6.5.52-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Download gald3r - version 6.5.52" /></a>
+  <a href="https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.5.107"><img src="https://img.shields.io/badge/DOWNLOAD%20HERE-v6.5.107-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Download gald3r - version 6.5.107" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Gald3r-Labs/gald3r/releases/download/v6.5.52/gald3r-6.5.52-windows-amd64.msi"><img src="https://img.shields.io/badge/Windows-MSI%20installer-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Download gald3r for Windows" /></a>
+  <a href="https://github.com/Gald3r-Labs/gald3r/releases/download/v6.5.107/gald3r-6.5.107-windows-amd64.msi"><img src="https://img.shields.io/badge/Windows-MSI%20installer-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Download gald3r for Windows" /></a>
   &nbsp;
-  <a href="https://github.com/Gald3r-Labs/gald3r/releases/download/v6.5.52/gald3r-6.5.52-darwin-arm64.pkg"><img src="https://img.shields.io/badge/macOS-.pkg%20installer-111111?style=for-the-badge&logo=apple&logoColor=white" alt="Download gald3r for macOS" /></a>
+  <a href="https://github.com/Gald3r-Labs/gald3r/releases/download/v6.5.107/gald3r-6.5.107-darwin-arm64.pkg"><img src="https://img.shields.io/badge/macOS-.pkg%20installer-111111?style=for-the-badge&logo=apple&logoColor=white" alt="Download gald3r for macOS" /></a>
   &nbsp;
-  <a href="https://github.com/Gald3r-Labs/gald3r/releases/download/v6.5.52/gald3r-6.5.52-linux-amd64.tar.gz"><img src="https://img.shields.io/badge/Linux-.tar.gz-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Download gald3r for Linux" /></a>
+  <a href="https://github.com/Gald3r-Labs/gald3r/releases/download/v6.5.107/gald3r-6.5.107-linux-amd64.tar.gz"><img src="https://img.shields.io/badge/Linux-.tar.gz-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Download gald3r for Linux" /></a>
 </p>
 
 <p align="center">
@@ -49,21 +49,19 @@ Upgrade an imported project locally with <code>gald3r upgrade</code>. Join its c
 </p>
 
 
-## Inside Gald3r 6.5.52
+## Inside Gald3r 6.5.107
 
-**Review the tests that matter.** The Full workflow asks the coder to name the tests that cover a change and report what ran. When a Go test fails, the review gate can rerun that case in isolation and compare it with the current target branch. This helps distinguish an existing failure from one introduced by the change.
+**Set a budget before work starts.** In Throne, choose **Set caps** or **Edit caps** to set token and USD limits. Scheduled work and **Run now** check the budget before queueing and again before launch.
 
-**Keep review attempts accountable.** A failed review counts toward a project's retry limit. If the reviewer cannot finish or the outcome cannot be recorded, resolve that interruption before starting another coding round. The owner can authorize a further attempt on a parked item.
+**Find eligible work in Full.** Run `/g-go-code` or `/g-go-review` without an ID to find eligible tasks and bugs in the current project.
 
-**Check approvals against current requirements.** Acceptance checks use the current ordered checklist in PostgreSQL, including when the project file has yet to be generated. A previously saved checklist cannot authorize a new owner-only condition. Use `gald3r task ac-check --help` to see how to prepare an approval request.
+**Know when spending can exceed a limit.** The bundled Claude and Codex command-line routes report usage after the job finishes. If you need a live cutoff, decline **Approve once** for those routes.
 
-**Track work through release.** When you approve a review in a Git project on PostgreSQL, supply the full commit you reviewed with `--reviewed-sha` unless the review already records that commit. If the change has yet to reach the integration branch and its required remote, it stays in Merge Wait.
+**Review approvals together.** Choose individual rows or all filtered results in Throne. Review your selection before applying it. If a record changes, refresh it before trying again.
 
-After integration, use `gald3r task land ID` or `gald3r bug land ID` to check the existing review. These commands verify the change without pushing or merging it. Release counts use evidence from the selected commits.
+**Resume interrupted work.** Gald3r checks that a checkout belongs to the active attempt before resuming it. Upgrade retries tell you where your edits were preserved.
 
-**Coordinate your upgrade.** Upgrades warn about older launchd and systemd jobs that can conflict with the machine host. The scheduler can resume at a future scheduled time when it verifies that the previous owner exited. Check host status for any remaining held jobs and the reason they are waiting.
-
-Keep a database backup. The native synchronization level is unchanged from 6.5.26. Upgrade each client to apply the new review and landing rules on its local board. See the [6.5.52 release notes](https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.5.52).
+Back up the database and preview the upgrade with `gald3r upgrade --dry-run` from the original checkout. See the [6.5.107 release notes](https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.5.107).
 
 [Explore the complete changelog](CHANGELOG.md) · [Find your app](https://gald3r.ai/apps/)
 
@@ -134,16 +132,16 @@ Worktrees are leaner: disposable checkouts no longer rebuild code graphs by defa
 <!-- BEGIN: gald3r-downloads -->
 ## Downloads
 
-**gald3r 6.5.52 — choose the download for your computer.**
+**gald3r 6.5.107 — choose the download for your computer.**
 
-On Windows, open the signed MSI. For a portable installation, extract the full Windows ZIP into its own folder and keep its files together. [Download the v6.5.52 checksum manifest](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.5.52/SHA256SUMS).
+On Windows, open the signed MSI. For a portable installation, extract the full Windows ZIP into its own folder and keep its files together. [Download the v6.5.107 checksum manifest](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.5.107/SHA256SUMS).
 
 | System | File | Size (bytes) | SHA-256 |
 |---|---|---:|---|
-| Windows x64 portable ZIP | [gald3r-6.5.52-windows-amd64.zip](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.5.52/gald3r-6.5.52-windows-amd64.zip) | 618,650,778 | <!-- sha256 gald3r-6.5.52-windows-amd64.zip -->`08bf0b3524f836bcb905c7f23e0243ada1c166bae868ad6749cad2a414950463`<!-- /sha256 --> |
-| Windows x64 installer | [gald3r-6.5.52-windows-amd64.msi](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.5.52/gald3r-6.5.52-windows-amd64.msi) | 554,774,528 | <!-- sha256 gald3r-6.5.52-windows-amd64.msi -->`740639e38f8b6e0a8fa93d6d52fc41c3ee60d5af6591e4efe4a8cdaf89d94a89`<!-- /sha256 --> |
-| macOS on Apple Silicon | [gald3r-6.5.52-darwin-arm64.pkg](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.5.52/gald3r-6.5.52-darwin-arm64.pkg) | 604,338,253 | <!-- sha256 gald3r-6.5.52-darwin-arm64.pkg -->`1c16c79df26694c7285cea012359e37d7aec1413d85d56990aec42a18046930b`<!-- /sha256 --> |
-| Linux x86-64 | [gald3r-6.5.52-linux-amd64.tar.gz](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.5.52/gald3r-6.5.52-linux-amd64.tar.gz) | 573,272,969 | <!-- sha256 gald3r-6.5.52-linux-amd64.tar.gz -->`a742d71b28eea20eb4419f827b05eee1c72745282a4187b96ae1e2e4c644b3fe`<!-- /sha256 --> |
+| Windows x64 portable ZIP | [gald3r-6.5.107-windows-amd64.zip](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.5.107/gald3r-6.5.107-windows-amd64.zip) | 621,917,304 | <!-- sha256 gald3r-6.5.107-windows-amd64.zip -->`2c5206524226ab6b2997e51aa47bd2e3773cc8bc4ea4b4c31d387bc2d01558bf`<!-- /sha256 --> |
+| Windows x64 installer | [gald3r-6.5.107-windows-amd64.msi](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.5.107/gald3r-6.5.107-windows-amd64.msi) | 557,670,400 | <!-- sha256 gald3r-6.5.107-windows-amd64.msi -->`e280288a276d3f7bc328e069c6ae321a18c0055c6cd14386857fbfef27443335`<!-- /sha256 --> |
+| macOS on Apple Silicon | [gald3r-6.5.107-darwin-arm64.pkg](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.5.107/gald3r-6.5.107-darwin-arm64.pkg) | 607,413,272 | <!-- sha256 gald3r-6.5.107-darwin-arm64.pkg -->`b710812dd0d8e2df5ab84680530b80c876307eef8844bd1228ea0c9a01b781b3`<!-- /sha256 --> |
+| Linux x86-64 | [gald3r-6.5.107-linux-amd64.tar.gz](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.5.107/gald3r-6.5.107-linux-amd64.tar.gz) | 576,452,096 | <!-- sha256 gald3r-6.5.107-linux-amd64.tar.gz -->`e14beb597ca6e02d78cbf448724400027749df292a2a9e9d7fed12ef3b7a1d68`<!-- /sha256 --> |
 
 ### Before installing
 

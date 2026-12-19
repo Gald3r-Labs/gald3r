@@ -1,7 +1,7 @@
 #!/bin/sh
 # Run from the tagged storefront checkout, or download and inspect this script first.
 set -eu
-tag=v6.5.52
+tag=v6.5.107
 base="https://github.com/Gald3r-Labs/gald3r/releases/download/$tag"
 case "$(uname -s)/$(uname -m)" in
   Darwin/arm64) suffix=darwin-arm64.pkg ;;
