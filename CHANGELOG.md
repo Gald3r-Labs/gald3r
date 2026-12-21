@@ -7,8 +7,42 @@ gald3r uses [Semantic Versioning](https://semver.org/).
 > This is the **product** changelog — what changed for you. Engineering-level detail
 > (internal refactors, task IDs, file moves) lives in the git history, not here.
 >
-> The engine has its own changelog at
-> [Gald3r-Labs/gald3r_core](https://github.com/Gald3r-Labs/gald3r_core/blob/main/CHANGELOG.md).
+> All V6 packages and release notes live in
+> [Gald3r-Labs/gald3r](https://github.com/Gald3r-Labs/gald3r/releases).
+
+---
+
+## 6.6.33
+
+### Let your AI platform work its own way
+
+Use the new `gald3r platform-native` commands (`guide`, `check`) and `/g-platform-native` dispatch to work against PostgreSQL-backed tasks and bugs with strong acceptance criteria, letting each tool and model pick its own execution strategy.
+
+### Gald3r IDE on all three operating systems
+
+Gald3r IDE now ships in the standard Linux (`gald3r_ide`) and macOS (`Gald3r IDE.app`) packages alongside Windows.
+
+### Classify tasks and bugs when creating them
+
+`gald3r task add` and `gald3r bug add` accept atomic `--feature` linking alongside `--subsystem`, and board creation validates subsystem and feature membership directly in PostgreSQL. Non-worktree agent runs and worktree runs file directly to PostgreSQL with deferred markdown refreshes, and `gald3r order intake` resolves subsystem tags from impacted paths.
+
+### Review and approve cleanly across CLI and Throne
+
+Owners can approve or deny tasks and bugs from the CLI or with `/g-approve`. In Throne, Feature approvals add a sortable feature ID column (`FEAT-NNN`), filter scoping and contrast are fixed across light and dark modes, long paths wrap cleanly, and Workspace Graph guards against null pulse events.
+
+### Triage external GitHub issues and trim MCP tool overhead
+
+Use `gald3r github-triage` (`add`, `list`, `decide`) to store sanitized, quarantined external issue reports in PostgreSQL before approval. Set `GALD3R_MCP_TOOLSET=hybrid` to opt into the smaller MCP surface backed by `gald3r_tool_search`, `gald3r_call_read`, and `gald3r_call_write`.
+
+### Diagnostics, platform freshness, and budget-checked skills
+
+`gald3r doctor` checks platform registry freshness and double-load collisions, detects offline-launch mode mismatches, and verifies cross-OS migration, mount, user identity, and presence state. Oversized skill files were split into reference documents with automated budget gates, six additional V5 project selftest checks were ported, OpenCode V2 compiled hooks are accepted, and zero-byte legacy `gald3r.db` files no longer block upgrades.
+
+### Coordinate your upgrade
+
+Back up the database before upgrading. From the original checkout, preview with `gald3r upgrade --dry-run`, then run `gald3r upgrade`. This release advances the native PostgreSQL schema (classification validation and `github_issue_triage`), so upgrade clients together before resuming synchronization.
+
+[Release notes and downloads](https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.6.33)
 
 ---
 
