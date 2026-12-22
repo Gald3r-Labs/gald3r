@@ -12,9 +12,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.6.33"><img src="https://img.shields.io/github/v/release/Gald3r-Labs/gald3r?label=version&color=blue" alt="latest gald3r version" /></a>
-  <a href="https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.6.33"><img src="https://img.shields.io/badge/release-V6-6f42c1" alt="Gald3r V6" /></a>
-  <a href="https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.6.33"><img src="https://img.shields.io/badge/OS-Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-informational" alt="Windows, macOS, Linux" /></a>
+  <a href="https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.6.35"><img src="https://img.shields.io/github/v/release/Gald3r-Labs/gald3r?label=version&color=blue" alt="latest gald3r version" /></a>
+  <a href="https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.6.35"><img src="https://img.shields.io/badge/release-V6-6f42c1" alt="Gald3r V6" /></a>
+  <a href="https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.6.35"><img src="https://img.shields.io/badge/OS-Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-informational" alt="Windows, macOS, Linux" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-FSL--1.1--Apache-green" alt="license" /></a>
 </p>
 
@@ -24,7 +24,7 @@
   <a href="PLATFORM_SUPPORT.md">Platform support</a>
 </p>
 
-<p align="center"><strong>Gald3r 6.6.33</strong><br />
+<p align="center"><strong>Gald3r 6.6.35</strong><br />
 Install the Windows suite with the signed MSI, or download the Apple silicon macOS package or Linux x64 archive.
 Upgrade an imported project locally with <code>gald3r upgrade</code>. Join its company board when you are ready to sync.</p>
 
@@ -33,15 +33,15 @@ Upgrade an imported project locally with <code>gald3r upgrade</code>. Join its c
 <h3 align="center">⬇️ &nbsp;Get gald3r</h3>
 
 <p align="center">
-  <a href="https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.6.33"><img src="https://img.shields.io/badge/DOWNLOAD%20HERE-v6.6.33-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Download gald3r - version 6.6.33" /></a>
+  <a href="https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.6.35"><img src="https://img.shields.io/badge/DOWNLOAD%20HERE-v6.6.35-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Download gald3r - version 6.6.35" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Gald3r-Labs/gald3r/releases/download/v6.6.33/gald3r-6.6.33-windows-amd64.msi"><img src="https://img.shields.io/badge/Windows-MSI%20installer-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Download gald3r for Windows" /></a>
+  <a href="https://github.com/Gald3r-Labs/gald3r/releases/download/v6.6.35/gald3r-6.6.35-windows-amd64.msi"><img src="https://img.shields.io/badge/Windows-MSI%20installer-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Download gald3r for Windows" /></a>
   &nbsp;
-  <a href="https://github.com/Gald3r-Labs/gald3r/releases/download/v6.6.33/gald3r-6.6.33-darwin-arm64.pkg"><img src="https://img.shields.io/badge/macOS-.pkg%20installer-111111?style=for-the-badge&logo=apple&logoColor=white" alt="Download gald3r for macOS" /></a>
+  <a href="https://github.com/Gald3r-Labs/gald3r/releases/download/v6.6.35/gald3r-6.6.35-darwin-arm64.pkg"><img src="https://img.shields.io/badge/macOS-.pkg%20installer-111111?style=for-the-badge&logo=apple&logoColor=white" alt="Download gald3r for macOS" /></a>
   &nbsp;
-  <a href="https://github.com/Gald3r-Labs/gald3r/releases/download/v6.6.33/gald3r-6.6.33-linux-amd64.tar.gz"><img src="https://img.shields.io/badge/Linux-.tar.gz-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Download gald3r for Linux" /></a>
+  <a href="https://github.com/Gald3r-Labs/gald3r/releases/download/v6.6.35/gald3r-6.6.35-linux-amd64.tar.gz"><img src="https://img.shields.io/badge/Linux-.tar.gz-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Download gald3r for Linux" /></a>
 </p>
 
 <p align="center">
@@ -49,7 +49,7 @@ Upgrade an imported project locally with <code>gald3r upgrade</code>. Join its c
 </p>
 
 
-## Inside Gald3r 6.6.33
+## Inside Gald3r 6.6.35
 
 **Let your AI platform work its own way.** Use `gald3r platform-native` (`guide`, `check`) and `/g-platform-native` against PostgreSQL-backed tasks and bugs with strong acceptance criteria.
 
@@ -61,7 +61,7 @@ Upgrade an imported project locally with <code>gald3r upgrade</code>. Join its c
 
 **Sanitized GitHub issue triage and hybrid MCP.** Use `gald3r github-triage` (`add`, `list`, `decide`) for quarantined external issues, or set `GALD3R_MCP_TOOLSET=hybrid` for a smaller MCP surface.
 
-Back up the database and preview the upgrade with `gald3r upgrade --dry-run` from the original checkout. Upgrade clients together before resuming sync. See the [6.6.33 release notes](https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.6.33).
+Back up the database and preview the upgrade with `gald3r upgrade --dry-run` from the original checkout. Upgrade clients together before resuming sync. See the [6.6.35 release notes](https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.6.35).
 
 [Explore the complete changelog](CHANGELOG.md) · [Find your app](https://gald3r.ai/apps/)
 
@@ -132,16 +132,16 @@ Worktrees are leaner: disposable checkouts no longer rebuild code graphs by defa
 <!-- BEGIN: gald3r-downloads -->
 ## Downloads
 
-**gald3r 6.6.33 — choose the download for your computer.**
+**gald3r 6.6.35 — choose the download for your computer.**
 
-On Windows, open the signed MSI. For a portable installation, extract the full Windows ZIP into its own folder and keep its files together. [Download the v6.6.33 checksum manifest](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.6.33/SHA256SUMS).
+On Windows, open the signed MSI. For a portable installation, extract the full Windows ZIP into its own folder and keep its files together. [Download the v6.6.35 checksum manifest](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.6.35/SHA256SUMS).
 
 | System | File | Size (bytes) | SHA-256 |
 |---|---|---:|---|
-| Windows x64 portable ZIP | [gald3r-6.6.33-windows-amd64.zip](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.6.33/gald3r-6.6.33-windows-amd64.zip) | 622,766,800 | <!-- sha256 gald3r-6.6.33-windows-amd64.zip -->`543ef6d93e66298d20c7e04860889392fa467df9871a1d444d60e3686aa48529`<!-- /sha256 --> |
-| Windows x64 installer | [gald3r-6.6.33-windows-amd64.msi](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.6.33/gald3r-6.6.33-windows-amd64.msi) | 558,374,912 | <!-- sha256 gald3r-6.6.33-windows-amd64.msi -->`051b1f69624b989fe173b04ba5564033281c0b7afbd16d29e1dc25ed9ae36a7e`<!-- /sha256 --> |
-| macOS on Apple Silicon | [gald3r-6.6.33-darwin-arm64.pkg](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.6.33/gald3r-6.6.33-darwin-arm64.pkg) | 622,765,830 | <!-- sha256 gald3r-6.6.33-darwin-arm64.pkg -->`4e23dfd4c6c7ad5be4a01c3b8268589cd3c96ebf335ac40462b50c50bda98a67`<!-- /sha256 --> |
-| Linux x86-64 | [gald3r-6.6.33-linux-amd64.tar.gz](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.6.33/gald3r-6.6.33-linux-amd64.tar.gz) | 590,766,092 | <!-- sha256 gald3r-6.6.33-linux-amd64.tar.gz -->`260f50a6f25b8b7ee4b0ea0c8defbd14bedc8e3eaa6bc4272851ec94867dbbe6`<!-- /sha256 --> |
+| Windows x64 portable ZIP | [gald3r-6.6.35-windows-amd64.zip](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.6.35/gald3r-6.6.35-windows-amd64.zip) | 622,766,800 | <!-- sha256 gald3r-6.6.35-windows-amd64.zip -->`4eab99dba2e27eb16a62f134147f57c1c685ef96dd0f71bc6137a3e5ab57936b`<!-- /sha256 --> |
+| Windows x64 installer | [gald3r-6.6.35-windows-amd64.msi](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.6.35/gald3r-6.6.35-windows-amd64.msi) | 558,374,912 | <!-- sha256 gald3r-6.6.35-windows-amd64.msi -->`834a075ad82a33f381758d6a3a2345b550f61a71071684c451dbd740a22c52be`<!-- /sha256 --> |
+| macOS on Apple Silicon | [gald3r-6.6.35-darwin-arm64.pkg](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.6.35/gald3r-6.6.35-darwin-arm64.pkg) | 622,765,830 | <!-- sha256 gald3r-6.6.35-darwin-arm64.pkg -->`4f278ba815edb97bbc6fd1f0f9d147b8ee41646ee8d117547682ed6392a5a70b`<!-- /sha256 --> |
+| Linux x86-64 | [gald3r-6.6.35-linux-amd64.tar.gz](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.6.35/gald3r-6.6.35-linux-amd64.tar.gz) | 590,766,092 | <!-- sha256 gald3r-6.6.35-linux-amd64.tar.gz -->`3393e1ffd50859819c125bfdd03581034eaa61c0f7959b451016af12084e63a1`<!-- /sha256 --> |
 
 ### Before installing
 

@@ -12,6 +12,32 @@ gald3r uses [Semantic Versioning](https://semver.org/).
 
 ---
 
+## 6.6.35
+
+Upgrades should finish without fighting your machine host, stalling in old worktrees, or quietly touching a retired SQLite file. Gald3r 6.6.35 fixes those upgrade and host shutdown failures on Windows and Linux, tightens PostgreSQL diagnostics, and makes Throne Approvals and Workspaces faster and easier to read.
+
+### Upgrades and host shutdown stop hanging
+
+- **Bounded shutdown and no restart loops:** Closing a project agent now stops waiting after 20 seconds and reports `504` with `state=closing` and its busy reason instead of hanging indefinitely. Opening a project refuses dying contexts, daemon deregistration waits until the resident closes, and a crash restart deferred by an upgrade hold backs off cleanly instead of firing right away.
+- **No cross-project lock stalls:** `Executor.Pass` now uses a cancellable lock and respects context cancellation so a busy project cannot freeze an idle project's shutdown. Valkyrie's state push now uses the run context instead of a background context, and `host stop` checks stop requests before taking another ticker pass.
+- **Faster upgrades on repos with worktrees:** Instruction-file pruning now skips `worktrees`, `.git`, and `node_modules`, removing multi-minute stalls during upgrades.
+- **Cleaner Windows state handling:** Missing `gald3r_version=` lines in `.gald3r/.identity` are inserted instead of being logged as already current, UTF-8 BOMs are stripped when reading `ggo_run_state*.json` handover files, and worktrees with only CRLF-vs-LF differences are no longer flagged as dirty (`BUG-096`).
+
+### Keep PostgreSQL boards honest in sandboxes and diagnostics
+
+- **No silent writes to retired SQLite boards:** `rememberLogs` and `artifactdb` now check the switch guard before opening or creating `.gald3r/gald3r.db`. Read-only commands (`platform-native check`, `identity check`, and read-only `doctor`) run with the switch guard in read-only mode so they never write to or create a zero-byte SQLite file, while pre-switch `gald3r db start` upgrades and `db switch --back` keep working.
+- **Clearer diagnostics:** `gald3r platform-native check` reports the switch marker path, state (`present`, `absent`, `ambiguous`, `inaccessible`, or `unresolved`), and local PostgreSQL hints without exposing secrets, and warns not to re-run `gald3r db switch` when a sandbox hides your home config. `gald3r identity check` and `doctor` warn on foreign-OS absolute paths without rewriting git-tracked `.identity` files.
+
+### Throne Approvals and Workspaces
+
+- **Pause button reliability (`BUG-014`):** Clicking Pause verifies that `hold=paused` persisted inside the database transaction, keeps controls honest while saving, and surfaces an alert if the pause did not stick.
+- **Faster, cleaner Approvals layout:** Scope filters are grouped with borders (`Workspaces` first, then folder-name `Projects`, `Features`, and `Subsystems`), duplicate project dropdowns are removed, status chips support multi-select with live counts, `Approve all` applies directly to filtered rows, and record-type tabs stay mounted for one-shot loading.
+- **PostgreSQL workspace hydration without wrappers:** Throne reads `workspace_id`, display names, `controlled_members`, `controller_path`, and verified local paths directly from PostgreSQL (with clean offline fallback and cross-OS path rejection on both Windows and POSIX), so repos with stale Windows links or unfilled template manifests still group cleanly under their controller.
+
+### Coordinate your upgrade
+
+Back up your local database and keep the previous installer before upgrading. Stop running agents cleanly, then upgrade all clients to 6.6.35 together before resuming background workers. Linux and macOS packages now include Gald3r IDE alongside Windows with stamped release versions.
+
 ## 6.6.33
 
 ### Let your AI platform work its own way
