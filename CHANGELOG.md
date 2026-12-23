@@ -12,6 +12,25 @@ gald3r uses [Semantic Versioning](https://semver.org/).
 
 ---
 
+## 6.6.36
+
+Gald3r 6.6.36 promotes `platform_native` into a first-class workflow in PostgreSQL and the CLI, keeps task and bug tracking intact when your AI platform works its own way, and fixes `gald3r identity check --dir`.
+
+### `platform_native` is now a first-class workflow
+
+- **First-class workflow in PostgreSQL:** Migration `0033_platform_native_sdlc_flavor` registers `platform_native` inside `gald3r.sdlc_flavor` alongside `lite`, `full`, and `swarm`, with idempotent `item_stage_transition` rows so `platform_native` items move cleanly through lightweight review, merge, and completion without heavy Full/Swarm review gates.
+- **Switch workflows from the CLI:** `gald3r config workflow platform_native` (including `--all`) is now supported directly alongside `lite`, `full`, and `swarm`, with updated command-reference documentation.
+- **Safe overlay refreshes:** Overlay refresh and pruning now check `flavours.json` before touching existing reviewers, agents, or hooks, preventing accidental pruning on `platform_native` projects.
+- **Built-in tracking and lifecycle checkpoints:** `gald3r platform-native` now keeps work tracked with tasks, bugs, features, subsystems, and `Task:`/`Bug:` commit trailers across five clear checkpoints (`created`, `working`, `finished`, `merged`, and `complete`).
+
+### Identity diagnostic fix
+
+- **`gald3r identity check --dir` (`BUG-125`):** `gald3r identity check` now respects the global `--dir` flag instead of falling back to the current working directory (`--root` > `--dir` > cwd).
+
+### Coordinate your upgrade
+
+Back up your local database and keep the previous installer before upgrading. Stop running agents cleanly, upgrade all clients together to 6.6.36, and then run `gald3r upgrade` on your projects.
+
 ## 6.6.35
 
 Upgrades should finish without fighting your machine host, stalling in old worktrees, or quietly touching a retired SQLite file. Gald3r 6.6.35 fixes those upgrade and host shutdown failures on Windows and Linux, tightens PostgreSQL diagnostics, and makes Throne Approvals and Workspaces faster and easier to read.
