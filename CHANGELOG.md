@@ -12,6 +12,16 @@ gald3r uses [Semantic Versioning](https://semver.org/).
 
 ---
 
+## [Unreleased]
+
+- **Tray status contract:** Added token-free `gald3r host tray-status [--json]` reporting host, PostgreSQL, sync, and sibling-binary availability for the upcoming cross-OS tray helper.
+- **Council room host wiring:** Throne's Council Room page now proxies `/host/v1/conversation/council/execute` through Go so the host bearer token never enters webview memory, adds a **Convene Host Room** action carrying `room_context`, and guards concurrent participant registration rollback.
+- **Board and classification hardening:** `gald3r idea promote` now accepts `--subsystem` and `--feature`, hot-inbox YAML frontmatter quotes feature names safely, and PostgreSQL raw upserts restrict `AllowUnclassified` strictly to legacy restore context.
+- **Sync and diagnostics:** Timeout retry guidance tests updated for `gald3r db world-tree-sync`, and Valkyrie's optional `BoardPull` now logs recovered panics instead of dropping them silently.
+- **Release governance:** `v6-release.yml` now requires D030 `version_count` evidence matching `VERSION_BASE.json`, `v6-promote.yml` chains `v6-docs.yml` automatically on release promotions, and a cross-platform `PreToolUse` task/bug gate hook ships in `gald3r_hooks_dev`.
+
+---
+
 ## 6.6.37
 
 Gald3r 6.6.37 fixes PostgreSQL feature linking (`BUG-097`) across CLI, MCP, epic expansion, and hot-inbox drafts, lays the foundation for multi-agent council rooms in Throne and the CLI, smooths out local AI provider edge cases, and sharpens sync and vault parity.
