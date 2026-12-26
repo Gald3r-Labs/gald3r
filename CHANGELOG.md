@@ -12,6 +12,33 @@ gald3r uses [Semantic Versioning](https://semver.org/).
 
 ---
 
+## 6.6.37
+
+Gald3r 6.6.37 fixes PostgreSQL feature linking (`BUG-097`) across CLI, MCP, epic expansion, and hot-inbox drafts, lays the foundation for multi-agent council rooms in Throne and the CLI, smooths out local AI provider edge cases, and sharpens sync and vault parity.
+
+### Feature linking works end-to-end on PostgreSQL again
+
+- **Legacy and modern features link cleanly (`BUG-097`):** `gald3r_api.registry_list` now returns each record's canonical `record_uuid`, and `gald3r task feature` / `gald3r bug feature` resolve UUIDs directly from PostgreSQL—even for older imported features.
+- **No more dropped features across creation paths:** `--feature` / `features` now flows through IDE MCP creation, `gald3r task expand`, and hot-inbox task and bug drafts.
+
+### Multi-agent council rooms (foundation)
+
+- **Room context & Round-1 snapshots:** Conversations now carry an explicit `room_context` taxonomy and isolated Round-1 snapshots, backed by an authenticated host council route, CLI flags, and Throne's Council Room selector and Best-Strategy Trio preset.
+
+### Smoother local AI & agent diagnostics
+
+- **OpenAI-compatible local backends:** Assistant messages with empty content default cleanly to `""`.
+- **Safer model edits & clearer guard errors:** Duplicate-model edits with no role skip empty role prompts, and hallucination/plan-skip guard failures report the rule name and a single-line ASCII-safe excerpt.
+
+### Sync, vault, and platform polish
+
+- **Plain-language sync failures & building blocks:** Explicit guidance for `refused`, `not_supported`, `probe`, `local_board`, and schema denials; `POST /sync/native/session` client caller; fail-soft Valkyrie `BoardPull` hook.
+- **Vault & overlay parity:** Hook-based vault reindexing now matches the CLI (`research`, `knowledge`, `projects`, excluding `research/github_repos/`, requiring `title:` frontmatter); `platform_native` is registered in `flavours.json`; non-agent docs are filtered cleanly; `hook_scripts` are counted separately from registered hooks.
+
+### Coordinate your upgrade
+
+Back up your local database and keep the previous installer before upgrading. Stop running agents cleanly, upgrade all clients together to 6.6.37, and run `gald3r db start` / `gald3r upgrade` so the updated `72_registry_list` database function is applied.
+
 ## 6.6.36
 
 Gald3r 6.6.36 promotes `platform_native` into a first-class workflow in PostgreSQL and the CLI, keeps task and bug tracking intact when your AI platform works its own way, and fixes `gald3r identity check --dir`.
