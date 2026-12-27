@@ -56,6 +56,7 @@ gald3r uses [Semantic Versioning](https://semver.org/).
   - Automated release checks use current repository names, compute development version counts (`completed` + `ships` readings with stale-anchor refusal), and document the `6.0.0`-to-candidate upgrade proof.
   - Single and batch `gald3r upgrade` preflight preserves matching local folder and UUID verification while schema migration is pending, and records the upgraded version in project identity and database rows.
   - `gald3r db rename-project` rewrites controller workspace manifests from the database.
+  - Same-second database backups advance cleanly to the next free second instead of failing with a filename collision.
   - Per-project `worker_allowed_tools` setting lets project owners explicitly opt in allowed hosted-worker tools (empty by default).
   - Unattended local research scheduling specification and native Windows/macOS/Linux qualification documentation added.
 
