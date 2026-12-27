@@ -1,0 +1,45 @@
+name: Update Star History
+
+on:
+  schedule:
+    - cron: '17 6 * * *' # Daily at 06:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  star-history:
+    name: Generate star-history SVG
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Generate assets/star-history.svg
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: >-
+          python3 -B .github/scripts/generate_star_history.py
+          --repo "${{ github.repository }}"
+          --output assets/star-history.svg
+          --milestones assets/star-milestones.json
+
+      - name: Commit and push only if changed
+        run: |
+          if git diff --quiet assets/star-history.svg && [ -n "$(git ls-files assets/star-history.svg)" ]; then
+            echo "No star history changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/star-history.svg
+          git diff --cached --quiet && exit 0
+          git commit -m "chore: update star history chart [skip ci]"
+          git push
