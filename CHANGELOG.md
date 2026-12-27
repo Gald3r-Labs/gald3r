@@ -24,6 +24,10 @@ gald3r uses [Semantic Versioning](https://semver.org/).
 - **Sync conflict resolution & key policy:** Added client and server sync keys and account periods schema, reachability-first conflict resolution with `landing_proofs` and local proof resolution (failing closed when proofs are absent), and secret masking (4-leading/4-trailing, full mask under 12 characters) with default `local_only` sync policy.
 - **Tray groundwork & council room host proxy:** Added token-free `gald3r host tray-status [--json]` plus cross-OS tray menu and structured argv action-resolver groundwork. Throne's Council Room page now proxies council execution through the Go host so bearer tokens never enter webview memory, adds a **Convene Host Room** action carrying `room_context`, and guards concurrent participant registration rollback.
 - **Automated Star History tracking:** Added a daily dark-mode Star History SVG generator workflow (ready to display in `README.md`).
+- **Updated `gfix` report form & GitHub issue templates:** Added `project_type`, `sdlc_flavor`, `layout_version`, `schema_version`, `ai_platform` (including Google Antigravity), `component`, and `install_method` fields across the field-report bundle, embedded template (explicit `(none)` when unset, redacted before review), CLI flags/auto-detection, and public GitHub issue forms.
+- **Longship TUI idle mini-games screen (reconciled):** Discoverable, keyboard-operated Games screen inside Longship allowing terminal play and return without leaving the session.
+- **MCP Streamable HTTP SSE & large media resource links (reconciled):** Added `Last-Event-ID` replay, progress streams, Origin checks, and resource-link handling for large screenshots alongside stdio bridge startup diagnostics and cooperative shutdown.
+- **Remote Assets Throne UI groundwork:** Added the **Remote Assets** view (`Credentials → Remote Assets`, fail-closed read-only until the desktop IPC bridge lands) with local/remote roster filtering, 6-level scope bindings, and effective-scope resolution preview.
 
 ### Fixed
 
@@ -40,6 +44,16 @@ gald3r uses [Semantic Versioning](https://semver.org/).
 - **Maintainer-pack boundary:** Kept internal maintainer packs strictly separated from public release bundles.
 - **Expanded platform & diagnostic checks:** Filtered non-agent docs across platform transforms, split `hook_scripts` counts from registered hooks, updated the Gemini CLI crawl entry to Google Antigravity, recorded the `6.6.33` release anchor, and improved feature-grouping and error-handling parity across Throne Approvals.
 - **Public-boundary issue triage guidance:** Added explicit rules keeping internal implementation details and private cross-repo commit links off public issue timelines and replies.
+- **Reconciled CLI, fleet, sync, doctor, and release fixes previously missing from release notes:**
+  - `gald3r doctor` exits cleanly on healthy installs and suggests only existing commands.
+  - `metrics backlog` and `workspace dashboard` read the PostgreSQL board instead of retired SQLite files.
+  - `sync status` reports the specific failure cause and one clear next step.
+  - Default `gald3r status` drops empty/zero placeholders (`--verbose` shows internal lifecycle fields).
+  - Fleet status compares running builds by exact build hash, commit, and build ID (fixing `wrong_binary`/`stopped` readings) and detects stale overlays by content.
+  - Liveness guard cooperative waits and resident MCP shutdown behavior no longer misfire.
+  - Controller filing refusals display member-relative paths for member folder pointers.
+  - Command-tree goldens match updated owner-retry and help surfaces.
+  - Automated release checks use current repository names, compute development version counts (`completed` + `ships` readings with stale-anchor refusal), and document the `6.0.0`-to-candidate upgrade proof.
 
 ---
 
