@@ -14,6 +14,10 @@ gald3r uses [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+---
+
+## 6.6.77
+
 ### Summary
 
 Gald3r 6.6.77 delivers this cycle's new capabilities **plus a full catch-up listing of 73 completed items** (and earlier reconciled deliveries) that were previously omitted from release notes due to board-tracking drift.
