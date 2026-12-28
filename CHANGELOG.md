@@ -27,7 +27,7 @@ gald3r uses [Semantic Versioning](https://semver.org/).
 - **Updated `gfix` report form & GitHub issue templates:** Added `project_type`, `sdlc_flavor`, `layout_version`, `schema_version`, `ai_platform` (including Google Antigravity), `component`, and `install_method` fields across the field-report bundle, embedded template (explicit `(none)` when unset, redacted before review), CLI flags/auto-detection, and public GitHub issue forms.
 - **Longship TUI idle mini-games screen (reconciled):** Discoverable, keyboard-operated Games screen inside Longship allowing terminal play and return without leaving the session.
 - **MCP Streamable HTTP SSE & large media resource links (reconciled):** Added `Last-Event-ID` replay, progress streams, Origin checks, and resource-link handling for large screenshots alongside stdio bridge startup diagnostics and cooperative shutdown.
-- **Remote Assets Throne UI groundwork:** Added the **Remote Assets** view (`Credentials → Remote Assets`, fail-closed read-only until the desktop IPC bridge lands) with local/remote roster filtering, 6-level scope bindings, and effective-scope resolution preview.
+- **Remote Assets Throne UI:** Added the **Remote Assets** view (`Credentials → Remote Assets`) backed by a desktop IPC binding (`list`/`bind` with 6-level scope validation and secret-redacted error handling, failing closed to read-only when running outside the desktop shell or as a non-owner), local/remote roster filtering, and effective-scope resolution preview.
 
 ### Fixed
 
@@ -56,7 +56,7 @@ gald3r uses [Semantic Versioning](https://semver.org/).
   - Automated release checks use current repository names, compute development version counts (`completed` + `ships` readings with stale-anchor refusal), and document the `6.0.0`-to-candidate upgrade proof.
   - Single and batch `gald3r upgrade` preflight preserves matching local folder and UUID verification while schema migration is pending, and records the upgraded version in project identity and database rows.
   - `gald3r db rename-project` rewrites controller workspace manifests from the database.
-  - Same-second database backups advance cleanly to the next free second instead of failing with a filename collision.
+  - Released, completed, and closed prerequisites satisfy dependency checks even when legacy status fields are empty, and `momentum_snapshot` rows now participate in generated row sync.
   - Per-project `worker_allowed_tools` setting lets project owners explicitly opt in allowed hosted-worker tools (empty by default).
   - Unattended local research scheduling specification and native Windows/macOS/Linux qualification documentation added.
 
