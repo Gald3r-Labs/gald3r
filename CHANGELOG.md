@@ -14,53 +14,85 @@ gald3r uses [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Summary
+
+Gald3r 6.6.77 delivers this cycle's new capabilities **plus a full catch-up listing of 73 completed items** (and earlier reconciled deliveries) that were previously omitted from release notes due to board-tracking drift.
+
 ### Added
 
-- **Enforced `platform_native` lifecycle:** Projects using `platform_native` automatically approve newly created tasks and bugs with an auditable creation note (leaving `lite`, `full`, and `swarm` strictly owner-gated). Added `gald3r platform-native checkpoint <ID> --stage <working|finished|merged|complete>` to advance items through PostgreSQL lifecycle history, including active-attempt completion for claimed tasks.
-- **Live PostgreSQL tool and commit gates:** The pre-tool task gate now covers Google Antigravity, Claude Code, Cursor, and other supported tools inside both the compiled hook binary and Python hook layer, verifying live PostgreSQL approval and active claim status before source edits. The `commit-msg` hook verifies live PostgreSQL item existence, approval, and stage status for `Task:` / `Bug:` commit trailers.
-- **Unified `remote-assets` framework (Phase 1):** Added the shared local/remote asset contract (`local_ai`, `storage`, `printer`, `display`, `vm`, `server`), 6-level scope inheritance (`company` → `team` → `corporate_user` → `retail_user` → `workspace` → `project`), readiness-gated leases with secret-redacted host audit logs, and full CLI lifecycle commands (`gald3r remote-assets {kinds,scopes,validate,register,list,bind,readiness,lease,release}`).
-- **Public Vault, Video Newsfeed & Throne controls:** Added dual kill-switches, score/volume bands, 3-strike AI review Human Work Queue, videos-only chronological newsfeed, non-export provenance boundaries, append-only editorial audit, per-account topic preferences, free-tier gating tests, and Throne's **News → Public Content** page with account-switch cache clearing.
-- **Librarian capability (Option A):** Added canonical `librarian` project type templates (`competitive_research` / `competition_research` aliased to `competitive_intel`), an opt-in catalog entry, portable cross-platform scheduler specs, the local research database schema, and cross-platform CLI commands (`gald3r librarian source {add|list|show|update|archive}`, read-only idempotent `import-legacy`, customer-export-safe `export`, and terminal `read {editions|alerts}`).
-- **Sync conflict resolution & key policy:** Added client and server sync keys and account periods schema, reachability-first conflict resolution with `landing_proofs` and local proof resolution (failing closed when proofs are absent), full row-sync support for order replies/decisions, additive history merging on concurrent status changes, soft delete/undelete travel, shortened child-list sync, and named unmapped-actor errors, plus secret masking (4-leading/4-trailing, full mask under 12 characters) with default `local_only` sync policy.
-- **Database-backed settings cascade & conversation model keys (schema foundation):** Added scoped `setting_value` overrides (`company` → `team` → `user` → `workspace` → `project` over factory defaults, strict per-mode scope validation, null pass-through) seeded with configuration, automation, `review_fail_cap`, and independent project-agent conversation provider/model defaults (`claude` / `claude-sonnet-5-5`).
-- **Cross-OS tray helper & council room host proxy:** Added token-free `gald3r host tray-status [--json]` plus the standalone persistent system tray / menu-bar helper (live host and database health, quick-launch for Throne, IDE, MD, and Longship with clear missing-binary state, update check and `gald3r upgrade`, and separate tray-only vs. stop-host exit; Linux and Windows builds ready, macOS AppKit link and native desktop visual checks pending). Throne's Council Room page now proxies council execution through the Go host so bearer tokens never enter webview memory, adds a **Convene Host Room** action carrying `room_context`, and guards concurrent participant registration rollback.
-- **Automated Star History tracking:** Added a daily dark-mode Star History SVG generator workflow (ready to display in `README.md`).
-- **Updated `gfix` report form & GitHub issue templates:** Added `project_type`, `sdlc_flavor`, `layout_version`, `schema_version`, `ai_platform` (including Google Antigravity), `component`, and `install_method` fields across the field-report bundle, embedded template (explicit `(none)` when unset, redacted before review), CLI flags/auto-detection, and public GitHub issue forms.
-- **Longship TUI idle mini-games screen (reconciled):** Discoverable, keyboard-operated Games screen inside Longship allowing terminal play and return without leaving the session.
-- **MCP Streamable HTTP SSE & large media resource links (reconciled):** Added `Last-Event-ID` replay, progress streams, Origin checks, and resource-link handling for large screenshots alongside stdio bridge startup diagnostics and cooperative shutdown.
-- **Remote Assets Throne UI:** Added the **Remote Assets** view (`Credentials → Remote Assets`) backed by a desktop IPC binding (`list`/`bind` with 6-level scope validation and secret-redacted error handling, failing closed to read-only when running outside the desktop shell or as a non-owner), local/remote roster filtering, and effective-scope resolution preview.
+#### `platform_native` Enforcement, Guardrails & Schema Parity
+- **Auto-approval at creation strictly for `platform_native`:** Newly created tasks and bugs auto-approve with an auditable creation note in `platform_native` projects, keeping `lite`, `full`, and `swarm` strictly owner-gated.
+- **Lifecycle checkpoint command:** Added `gald3r platform-native checkpoint <ID> --stage <working|finished|merged|complete>` to advance items through PostgreSQL lifecycle history.
+- **Embedded parallel-worker safety rules:** Compiled parallel-worker safety rules directly into the `platform_native` guide.
+- **Live PostgreSQL pre-tool task gate:** Hardened the pre-tool gate in both the compiled hook binary and Python hook layer for Google Antigravity, Claude Code, Cursor, and other supported tools—checking live PostgreSQL approval and active claim status before edits.
+- **Live PostgreSQL `commit-msg` hook:** Verifies item existence, approval, and stage status on `Task:` / `Bug:` commit trailers against PostgreSQL.
+- **Required classification at creation:** Enforced subsystem and feature membership on task and bug creation.
+- **Paired schema migrations & 32-char revision guard:** Paired server migrations for `platform_native` auto-approval, sync keys/account periods, librarian schema, and settings cascade; shortened unapplied migration revision IDs to fit PostgreSQL's 32-character version table (with automated guard test), verified end-to-end on PostgreSQL 18 with `pgvector`.
+
+#### Cross-OS System Tray & Throne Desktop
+- **Cross-OS system tray / menu-bar helper:** Added token-free `gald3r host tray-status [--json]` and the standalone persistent tray helper showing live host/database health, quick-launch for Throne, Gald3r IDE, Gald3r MD, and Longship (clearly reporting missing binaries), update checks/upgrades, and separate **Quit tray icon** vs. **Stop host and quit** actions. *(Built on Windows, macOS, and Linux; live-verified on Linux desktop.)*
+- **Remote Assets Throne UI & desktop IPC:** Added **Credentials → Remote Assets** with local/remote filtering, 6-level scope preview, readiness/lease actions, and a fail-closed desktop IPC binding (read-only outside the desktop shell or for non-owners).
+- **Owner dashboard, 3-strike Human Work Queue & Public Content:** Added Throne's owner dashboard, 3-strike AI-review Human Work Queue, and **News → Public Content** view with account-switch cache clearing.
+- **Council Room host proxy & context selector:** Proxied council execution through the Go host (no bearer tokens in webview memory) with `room_context` selector and Best-Strategy Trio preset.
+
+#### Unified `remote-assets` & Librarian (Option A)
+- **Full `remote-assets` CLI lifecycle:** Added `gald3r remote-assets {kinds,scopes,validate,register,list,bind,readiness,lease,release}` covering Phase 1 compute and Phase 2 devices with 6-level scope inheritance and readiness-gated leases.
+- **Librarian agent, skills & project type:** Added the canonical `librarian` agent, progressive-disclosure skills, optional project type fit-out (`competitive_research` / `competition_research` aliased to `competitive_intel`), and opt-in catalog entry.
+- **Librarian local schema & row-sync classification:** Added the local PostgreSQL research schema (11+1 tables + slot receipts) and classified GitHub issue triage and 12 research tables as machine-local.
+- **Librarian cross-platform CLI:** Added `gald3r librarian source {add|list|show|update|archive}`, read-only idempotent `import-legacy`, customer-export-safe `export`, and terminal `read {editions|alerts}`.
+- **Librarian portable scheduling:** Ported the 4 scheduled research jobs and playlist queue cross-platform, with the unattended local research scheduling specification.
+
+#### Sync, Settings Cascade, Vault & Newsfeed
+- **Task & bug conflict detection:** Added reachability-first row-sync conflict detection with `landing_proofs` and local proof resolution so clients know which copy landed and what must be pulled.
+- **Sync keys & account periods schema:** Added stable UUIDs across the seven account-owned tables, begin/end dates on accounts, and account-scoped uniqueness on layout settings.
+- **Generated row-sync functions (child lists, history, actors, soft delete):** Added full child-list replacement, additive history merging, actor mapping, soft delete/undelete travel, and named unmapped-actor errors.
+- **Native sync session check client:** Added the Go native sync session-check call and typed answers.
+- **Valkyrie periodic board pull:** Connector loop invokes board pull each tick in server-authority mode (fail-soft, logging recovered panics).
+- **Database-backed settings cascade (schema foundation):** Added scoped `setting_value` overrides (`company` → `team` → `user` → `workspace` → `project` over factory defaults) seeded with configuration, automation switches, `review_fail_cap`, and independent project-agent conversation defaults (`claude` / `claude-sonnet-5-5`).
+- **Public Vault, Video Newsfeed & editorial audit:** Added server routes, dual kill-switches, score/volume bands, append-only editorial audit, and non-export provenance enforcement.
+- **Conversation room context & Round-1 snapshots:** Extended conversation scope with `room_context` taxonomy and isolated Round-1 snapshot rules.
+- **Per-project hosted-worker tool opt-in:** Added `worker_allowed_tools` (empty by default, owner-set) so hosted workers can be authorized to invoke interpreters such as Python.
+
+#### Field Reporting, CLI, MCP, TUI & Release Tooling
+- **Updated `gfix` report form & GitHub issue templates:** Added `project_type`, `sdlc_flavor`, `layout_version`, `schema_version`, `ai_platform` (including Google Antigravity), `component`, and `install_method` fields across CLI flags/auto-detection, redacted bundles, embedded template (`v2`), and public GitHub issue forms.
+- **Automated Star History tracking:** Added a daily dark-mode Star History SVG generator workflow (ready for `README.md`).
+- **Longship TUI idle mini-games screen (reconciled):** Discoverable, keyboard-operated Games screen inside Longship.
+- **MCP Streamable HTTP SSE & large image links (reconciled):** Added resident HTTP SSE streaming (`Last-Event-ID` replay, Origin checks) and resource links for large screenshots.
+- **Vault written-notes-only indexing (reconciled):** Vault catalog indexes authored notes only, never raw cloned repositories.
+- **Computed development version counting (reconciled):** Computes `6.Y.N` from completed/shipped items since the previous release anchor (`completed` and `ships` readings, stale-anchor refusal).
+- **Public-boundary issue triage rule & private lab testing docs (reconciled):** Explicit hygiene rules keeping internal details off public issue threads, plus native Windows/macOS/Linux qualification docs.
+- **Review-admission recovery options (reconciled):** Added operator-only `gald3r task review-admit --supersede` and `--apply-recorded-verdict`.
 
 ### Fixed
 
-- **Review infrastructure error handling (issue 86):** HTTP 402, 429, 401, 403, and 5xx responses, TLS handshake errors, timeouts, and insufficient-balance/credit messages are now classified as `infrastructure_error` transport failures instead of substantive review verdicts—items stay in `Review Wait` and `fail_count` does not increment.
-- **Reasoning-only empty completion diagnostics (issue 86):** OpenAI-compatible adapters now track reasoning token usage and report reasoning vs. completion vs. 0 answer tokens clearly instead of a generic "no explicit verdict" error.
-- **Review CLI preflight & `--reviewed-sha` clarity (issue 86):** `go-review` now checks whether an external reviewer CLI is usable before creating worktrees or spawning child agents, and `--help` plus refusal messages for `go-review` / `go-bug-review` clearly state the full 40-char SHA-1 (or 64-char SHA-256) and current checkout `HEAD` requirement.
-- **Overlay refreshes preserve custom instructions:** Custom content outside generated `AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `QWEN.md`, and `WARP.md` marker blocks is preserved during overlay refresh, and `gald3r platform reconcile` honors the global `--dir` flag.
-- **Classification & upgrade ergonomics:** `gald3r idea promote` and `gald3r workspace order intake` accept `--subsystem` and `--feature`, `gald3r upgrade --only/--except` matches bare folder names, hot-inbox YAML frontmatter quotes feature names safely, raw PostgreSQL upserts restrict unclassified writes strictly to legacy restore context, and Valkyrie's optional `BoardPull` logs recovered panics.
-- **Portable release & hook tooling:** Cross-platform workspace manifest discovery fixes release counting when portable manifests omit `local_path`, release promotion chains automated documentation builds, portable executable `pre-push` hooks replace stale Windows-only hook paths, and release checks enforce commit-based version counting.
+#### Review & AI Provider Reliability (Public Issue 86)
+- **Infrastructure error classification:** HTTP 402, 429, 401, 403, and 5xx responses, TLS handshake errors, timeouts, and insufficient-balance/credit messages are classified as `infrastructure_error` transport failures—never as substantive review `FAIL`s—so items stay in `Review Wait` and `fail_count` does not increment.
+- **Reasoning-only empty completion diagnostics:** OpenAI-compatible adapters track reasoning token usage and report reasoning vs. completion vs. zero answer tokens instead of a generic "no explicit verdict" error.
+- **External reviewer CLI preflight & SHA contract:** `go-review` checks whether the external reviewer CLI is usable before creating worktrees or spawning child agents, and `--help`/refusal messages clearly state the full 40-char SHA-1 (or 64-char SHA-256) and current checkout `HEAD` requirement.
+- **Empty assistant content & role prompt guards:** Prevented `null` assistant message content in backend packages, skipped empty role prompts when adding duplicate models with no role, and included single-line ASCII-safe excerpts in hallucination guard failures.
 
-### Previously Unmentioned Highlights from `6.6.33`–`6.6.37`
+#### `platform_native`, Upgrades, Linking & Database Fixes
+- **Claimed-task checkpoint completion:** Fixed `platform-native checkpoint --stage finished` failing on claimed tasks requiring an active completion attempt or dedicated writer.
+- **PostgreSQL `registry_list` UUID fix:** Restored canonical `record_uuid` return so task/bug feature linking works for legacy imported features.
+- **Released-dependency clearance fix:** Released, completed, and closed prerequisites clear dependency checks even when legacy status fields are empty.
+- **Windows older-schema upgrade repair (reconciled):** Emergency preflight repair for imported Windows checkouts on an older PostgreSQL schema.
+- **Batch upgrade `--except` & version recording (reconciled):** `gald3r upgrade --all` honors `--except` flags and bare folder names, and records the upgraded version in `.identity` and the project row.
+- **`workspace order intake` classification flags:** Accepts `--subsystem` and `--feature` when taking in work orders lacking classification.
+- **Overlay refreshes preserve custom content:** Preserves user edits outside generated marker blocks (`AGENTS.md` and sibling instruction files), includes `.claude/agents/README.md` in the Claude overlay, and filters non-agent docs across platform transforms.
+- **Controller workspace manifest rewrite (reconciled):** Rewrites controller workspace manifests from PostgreSQL when a member or workspace name changes.
+- **Same-second database backup collision fix (reconciled):** Generates distinct sequential filenames when two backups run in the same second.
+- **PostgreSQL 18 deployment manifests (reconciled):** Updated server restore drill, overlay patches, and migration job manifests from PostgreSQL 16 to PostgreSQL 18.
+- **Approval-pickup & soft-delete classification probes:** Fixed classification probes in database migration tests.
 
-- **Review-admission recovery options:** Added operator-only `gald3r task review-admit --supersede` (for stranded unjudged admissions) and `--apply-recorded-verdict` (for recorded passes that never finalized).
-- **Maintainer-pack boundary:** Kept internal maintainer packs strictly separated from public release bundles.
-- **Expanded platform & diagnostic checks:** Filtered non-agent docs across platform transforms, split `hook_scripts` counts from registered hooks, updated the Gemini CLI crawl entry to Google Antigravity, recorded the `6.6.33` release anchor, and improved feature-grouping and error-handling parity across Throne Approvals.
-- **Public-boundary issue triage guidance:** Added explicit rules keeping internal implementation details and private cross-repo commit links off public issue timelines and replies.
-- **Reconciled CLI, fleet, sync, doctor, and release fixes previously missing from release notes:**
-  - `gald3r doctor` exits cleanly on healthy installs and suggests only existing commands.
-  - `metrics backlog` and `workspace dashboard` read the PostgreSQL board instead of retired SQLite files.
-  - `sync status` reports the specific failure cause and one clear next step.
-  - Default `gald3r status` drops empty/zero placeholders (`--verbose` shows internal lifecycle fields).
-  - Fleet status compares running builds by exact build hash, commit, and build ID (fixing `wrong_binary`/`stopped` readings) and detects stale overlays by content.
-  - Liveness guard cooperative waits and resident MCP shutdown behavior no longer misfire.
-  - Controller filing refusals display member-relative paths for member folder pointers.
-  - Command-tree goldens match updated owner-retry and help surfaces.
-  - Automated release checks use current repository names, compute development version counts (`completed` + `ships` readings with stale-anchor refusal), and document the `6.0.0`-to-candidate upgrade proof.
-  - Single and batch `gald3r upgrade` preflight preserves matching local folder and UUID verification while schema migration is pending, and records the upgraded version in project identity and database rows.
-  - `gald3r db rename-project` rewrites controller workspace manifests from the database.
-  - Same-second database backups advance cleanly to the next free second instead of failing with a filename collision.
-  - Released, completed, and closed prerequisites satisfy dependency checks even when legacy status fields are empty, and `momentum_snapshot` rows now participate in generated row sync.
-  - Per-project `worker_allowed_tools` setting lets project owners explicitly opt in allowed hosted-worker tools (empty by default).
-  - Unattended local research scheduling specification and native Windows/macOS/Linux qualification documentation added.
+#### CLI, Fleet, Sync, Doctor & Test Hygiene (Reconciled)
+- **Specific World Tree sync failure messages & actionable `sync status`:** Specific failure classes replace generic errors, and `sync status` prints the real cause plus one clear next step.
+- **`gald3r doctor` clean exits & valid suggestions:** Exits `0` on healthy installs and recommends only existing commands.
+- **`metrics backlog` & `workspace dashboard` on PostgreSQL:** Read the live PostgreSQL board instead of retired SQLite files.
+- **Leaner default `gald3r status`:** Dropped empty/zero placeholders and internal lifecycle fields from default output (`--verbose` for internals) and reduced runtime overhead.
+- **Accurate fleet build identity & content-based overlay staleness:** Shows exact build hash, commit, and schema level each running program answers; fixes `wrong_binary` and stopped-member `unhealthy` readings; compares overlay content.
+- **MCP STDIO bridge diagnostics & shutdown:** Fixed Codex STDIO bridge startup diagnostics and cooperative shutdown.
+- **Liveness guard, filing refusals, command-tree goldens & coverage:** Fixed liveness guard test annotations, printed member-relative paths on controller filing refusals, refreshed command-tree goldens, classified 42 missing leaf commands in switch-coverage checks, and stabilized 65 failing tests plus a panic in the commands test suite.
+- **Portable release & hook tooling:** Fixed Linux/macOS manifest defaults and missing `local_path` handling in version counting, replaced non-executable Windows-path `pre-push` hooks with portable executable hooks, updated release workflows to current repository names, documented the `6.0.0`-to-candidate upgrade proof, and aligned parked workflow test copies after chaining docs export into promotion.
 
 ---
 
