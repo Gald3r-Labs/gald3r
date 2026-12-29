@@ -12,9 +12,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.6.77"><img src="https://img.shields.io/github/v/release/Gald3r-Labs/gald3r?label=version&color=blue" alt="latest gald3r version" /></a>
-  <a href="https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.6.77"><img src="https://img.shields.io/badge/release-V6-6f42c1" alt="Gald3r V6" /></a>
-  <a href="https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.6.77"><img src="https://img.shields.io/badge/OS-Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-informational" alt="Windows, macOS, Linux" /></a>
+  <a href="https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.6.85"><img src="https://img.shields.io/github/v/release/Gald3r-Labs/gald3r?label=version&color=blue" alt="latest gald3r version" /></a>
+  <a href="https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.6.85"><img src="https://img.shields.io/badge/release-V6-6f42c1" alt="Gald3r V6" /></a>
+  <a href="https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.6.85"><img src="https://img.shields.io/badge/OS-Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-informational" alt="Windows, macOS, Linux" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-FSL--1.1--Apache-green" alt="license" /></a>
 </p>
 
@@ -24,7 +24,7 @@
   <a href="PLATFORM_SUPPORT.md">Platform support</a>
 </p>
 
-<p align="center"><strong>Gald3r 6.6.77</strong><br />
+<p align="center"><strong>Gald3r 6.6.85</strong><br />
 Install the Windows suite with the signed MSI, or download the Apple silicon macOS package or Linux x64 archive.
 Upgrade an imported project locally with <code>gald3r upgrade</code>. Join its company board when you are ready to sync.</p>
 
@@ -33,15 +33,15 @@ Upgrade an imported project locally with <code>gald3r upgrade</code>. Join its c
 <h3 align="center">⬇️ &nbsp;Get gald3r</h3>
 
 <p align="center">
-  <a href="https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.6.77"><img src="https://img.shields.io/badge/DOWNLOAD%20HERE-v6.6.77-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Download gald3r - version 6.6.77" /></a>
+  <a href="https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.6.85"><img src="https://img.shields.io/badge/DOWNLOAD%20HERE-v6.6.85-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Download gald3r - version 6.6.85" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Gald3r-Labs/gald3r/releases/download/v6.6.77/gald3r-6.6.77-windows-amd64.msi"><img src="https://img.shields.io/badge/Windows-MSI%20installer-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Download gald3r for Windows" /></a>
+  <a href="https://github.com/Gald3r-Labs/gald3r/releases/download/v6.6.85/gald3r-6.6.85-windows-amd64.msi"><img src="https://img.shields.io/badge/Windows-MSI%20installer-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Download gald3r for Windows" /></a>
   &nbsp;
-  <a href="https://github.com/Gald3r-Labs/gald3r/releases/download/v6.6.77/gald3r-6.6.77-darwin-arm64.pkg"><img src="https://img.shields.io/badge/macOS-.pkg%20installer-111111?style=for-the-badge&logo=apple&logoColor=white" alt="Download gald3r for macOS" /></a>
+  <a href="https://github.com/Gald3r-Labs/gald3r/releases/download/v6.6.85/gald3r-6.6.85-darwin-arm64.pkg"><img src="https://img.shields.io/badge/macOS-.pkg%20installer-111111?style=for-the-badge&logo=apple&logoColor=white" alt="Download gald3r for macOS" /></a>
   &nbsp;
-  <a href="https://github.com/Gald3r-Labs/gald3r/releases/download/v6.6.77/gald3r-6.6.77-linux-amd64.tar.gz"><img src="https://img.shields.io/badge/Linux-.tar.gz-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Download gald3r for Linux" /></a>
+  <a href="https://github.com/Gald3r-Labs/gald3r/releases/download/v6.6.85/gald3r-6.6.85-linux-amd64.tar.gz"><img src="https://img.shields.io/badge/Linux-.tar.gz-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Download gald3r for Linux" /></a>
 </p>
 
 <p align="center">
@@ -49,9 +49,17 @@ Upgrade an imported project locally with <code>gald3r upgrade</code>. Join its c
 </p>
 
 
-## Inside Gald3r 6.6.77
+## Inside Gald3r 6.6.85
 
-Gald3r **6.6.77** ships this cycle's new capabilities alongside a **complete catch-up record of 73 completed items** and earlier reconciled deliveries previously omitted from earlier release notes:
+Gald3r **6.6.85** is a focused reliability patch addressing team onboarding diagnostics, linked Git worktrees, Windows hook/sync edge cases, and release-automation polish discovered immediately after `6.6.77`:
+
+- **Team onboarding & board sync diagnostics:** Clear refusals when `.gald3r/.identity` is gitignored or missing from `HEAD`, both local and supplied UUIDs printed on join mismatch, and clearer organization board resolution messages distinguishing unmirrored boards from legacy intake-only rows.
+- **Linked Git worktrees & hook reliability:** Identity checks now accept linked Git worktrees of the same repository while still refusing plain copies and unrelated repos; commit-message verification resolves Git's common directory and preserves mapped drives over SMB; and the stop-hook run-state reader strips UTF-8 BOMs before parsing JSON.
+- **Release engineering:** Read-only `actions: read` permission for chained documentation export and release anchor metadata synchronization.
+
+*No database schema migrations beyond 6.6.77.* See the [6.6.85 release notes](https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.6.85) or the [6.6.77 release notes](https://github.com/Gald3r-Labs/gald3r/releases/tag/v6.6.77).
+
+### Included from 6.6.77
 
 - **Enforced `platform_native` workflow:** Auto-approval at creation strictly on `platform_native` (`lite`, `full`, and `swarm` stay owner-gated), `gald3r platform-native checkpoint`, embedded parallel-worker safety rules, live PostgreSQL pre-tool task gate (compiled binary + Python hooks across Antigravity, Claude Code, Cursor, and more), live PostgreSQL `commit-msg` hook, required classification on create, paired server migrations, and 32-character revision-length guard.
 - **Cross-OS system tray & Throne desktop:** Token-free `gald3r host tray-status [--json]`, standalone persistent tray helper (Linux live-verified; Windows & macOS native builds passing), **Credentials → Remote Assets** UI with fail-closed desktop IPC, owner dashboard, 3-strike Human Work Queue, **News → Public Content**, and Council Room host proxy (`room_context` + Best-Strategy Trio preset).
@@ -131,16 +139,16 @@ Worktrees are leaner: disposable checkouts no longer rebuild code graphs by defa
 <!-- BEGIN: gald3r-downloads -->
 ## Downloads
 
-**gald3r 6.6.77 — choose the download for your computer.**
+**gald3r 6.6.85 — choose the download for your computer.**
 
-On Windows, open the signed MSI. For a portable installation, extract the full Windows ZIP into its own folder and keep its files together. [Download the v6.6.77 checksum manifest](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.6.77/SHA256SUMS).
+On Windows, open the signed MSI. For a portable installation, extract the full Windows ZIP into its own folder and keep its files together. [Download the v6.6.85 checksum manifest](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.6.85/SHA256SUMS).
 
 | System | File | Size (bytes) | SHA-256 |
 |---|---|---:|---|
-| Windows x64 portable ZIP | [gald3r-6.6.77-windows-amd64.zip](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.6.77/gald3r-6.6.77-windows-amd64.zip) | 624,042,223 | <!-- sha256 gald3r-6.6.77-windows-amd64.zip -->`53dcbca815840eee3a08a6b804d0f1b68d2ba246578ca9a8a9b1a02b3a3847d0`<!-- /sha256 --> |
-| Windows x64 installer | [gald3r-6.6.77-windows-amd64.msi](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.6.77/gald3r-6.6.77-windows-amd64.msi) | 559,464,448 | <!-- sha256 gald3r-6.6.77-windows-amd64.msi -->`125fa8a37462dad89f251f68eec01f8e78f14ff5e759237ca1bab257a4244015`<!-- /sha256 --> |
-| macOS on Apple Silicon | [gald3r-6.6.77-darwin-arm64.pkg](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.6.77/gald3r-6.6.77-darwin-arm64.pkg) | 624,004,463 | <!-- sha256 gald3r-6.6.77-darwin-arm64.pkg -->`a2cf433022812ce40ecc2bc77bc72973678bab93b24059c6348b8acbed54f557`<!-- /sha256 --> |
-| Linux x86-64 | [gald3r-6.6.77-linux-amd64.tar.gz](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.6.77/gald3r-6.6.77-linux-amd64.tar.gz) | 592,068,498 | <!-- sha256 gald3r-6.6.77-linux-amd64.tar.gz -->`26df251b831b0ee7da603997d73b25332fadc5065ba21706b56ac94423071a8a`<!-- /sha256 --> |
+| Windows x64 portable ZIP | [gald3r-6.6.85-windows-amd64.zip](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.6.85/gald3r-6.6.85-windows-amd64.zip) | 624,041,945 | <!-- sha256 gald3r-6.6.85-windows-amd64.zip -->`eeb9eaf8bd35c0a27cd6f678262bbadfd637aced24db6c7a770ab1b7233dd89a`<!-- /sha256 --> |
+| Windows x64 installer | [gald3r-6.6.85-windows-amd64.msi](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.6.85/gald3r-6.6.85-windows-amd64.msi) | 559,480,832 | <!-- sha256 gald3r-6.6.85-windows-amd64.msi -->`094e636588affd4d2bd0843e04af6c2c2a68e52407711f1899146627121398b3`<!-- /sha256 --> |
+| macOS on Apple Silicon | [gald3r-6.6.85-darwin-arm64.pkg](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.6.85/gald3r-6.6.85-darwin-arm64.pkg) | 624,024,096 | <!-- sha256 gald3r-6.6.85-darwin-arm64.pkg -->`fac2f1ee86d12912a15dbe9d6fd1782b4bf91450dd6f3861e0a3f2bfda878c96`<!-- /sha256 --> |
+| Linux x86-64 | [gald3r-6.6.85-linux-amd64.tar.gz](https://github.com/Gald3r-Labs/gald3r/releases/download/v6.6.85/gald3r-6.6.85-linux-amd64.tar.gz) | 592,088,050 | <!-- sha256 gald3r-6.6.85-linux-amd64.tar.gz -->`a7eed66fc5d2a56ba722ce476669cd0f223911885fc33749bb97c6b2bb2a1fcb`<!-- /sha256 --> |
 
 ### Before installing
 
