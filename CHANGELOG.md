@@ -16,6 +16,23 @@ gald3r uses [Semantic Versioning](https://semver.org/).
 
 ---
 
+## 6.6.85
+
+### Summary
+
+Gald3r 6.6.85 is a focused reliability patch addressing team onboarding, linked Git worktrees, UTF-8 BOM handling, and release-automation polish.
+
+### Fixed
+- **Actionable diagnostics for missing or gitignored project identity:** Board-sync refusals now clearly detect when `.gald3r/.identity` is ignored by Git or absent from `HEAD` while board files are tracked, instead of routing project owners into a join deadlock.
+- **Clear project UUID mismatch errors on join:** Joining a checkout with a mismatched project UUID now displays both the checkout's project UUID and the supplied argument.
+- **Clearer organization board resolution messages:** When joining a company board with no mirrored rows yet in the caller's verified organization, the server now distinguishes unmirrored boards from legacy intake-only rows without exposing cross-organization existence.
+- **Linked Git worktrees permitted in identity checks:** Running Gald3r commands inside a linked Git worktree of the same repository now passes identity verification instead of falsely refusing as a copied project (plain copies and unrelated repositories remain refused).
+- **Worktree and mapped-drive safety in commit verification:** Commit-message board checks now resolve the main checkout root via Git's common directory for linked worktrees and preserve mapped-drive paths over SMB.
+- **UTF-8 BOM handling in run-state hook:** Stripped leading UTF-8 BOM bytes before parsing `ggo_run_state.json` in the stop-hook dispatcher.
+- **Release automation:** Granted `actions: read` on the promotion workflow for chained documentation export and recorded the `6.6.77` server commit baseline.
+
+---
+
 ## 6.6.77
 
 ### Summary
