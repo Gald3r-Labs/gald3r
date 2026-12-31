@@ -16,6 +16,26 @@ gald3r uses [Semantic Versioning](https://semver.org/).
 
 ---
 
+## 6.6.119
+
+### Summary
+
+Gald3r 6.6.119 is a targeted reliability patch bundling 7 fixes across Windows upgrades, host shutdown, cooperative MCP shutdown, identity reconciliation, and PostgreSQL timeout diagnostics.
+
+### Added
+- **Explicit `--project-id` on `identity retarget`:** Added `--project-id <uuid>` (mutually exclusive with `--regenerate-id`, optional `--name`) to `gald3r identity retarget` across legacy and split identity layouts, and updated upgrade refusal hints to reference it directly.
+
+### Fixed
+- **Safe `host stop` recovery on stale `host.pid`:** When `host.lock` is held by a live host but `host.pid` is missing or stale (such as after an in-place Windows MSI update), `gald3r host stop` now queries `GET /host/v1/health`, verifies the reported PID is a live Gald3r host process before issuing a cooperative stop request, refuses unverified PIDs, and prints actionable manual recovery guidance (`host.pid`, `host.json`, port `7676`).
+- **Longer busy-host upgrade pre-flight wait:** Raised the timeout querying `/host/v1/project-agents` during upgrade pre-flight from 3s to 15s and added `gald3r host status`/`stop` guidance when the host is busy or unreachable.
+- **Cooperative stop for no-project MCP bridges:** Fixed `gald3r mcp serve` started outside a project folder so it watches for cooperative stop requests and parent process exit, preventing `gald3r upgrade --stop-processes` and `gald3r shutdown` from hanging on stragglers.
+- **Actionable project-agent close diagnostics:** Tracked exact shutdown phases during project-agent close so HTTP 504 timeouts name the stalled step instead of a generic message, and capped deferred-projection lock waits during shutdown to 3s.
+- **Accurate PostgreSQL connect failures:** Fixed board inspection to report `server_not_running` instead of `schema_not_installed` when PostgreSQL accepts status probes but connect or open calls time out under load. `gald3r upgrade` now refuses with `database_connect_failed` instead of misplanning an already-imported repository as a fresh import.
+- **Pending migrations take precedence:** `gald3r upgrade --dry-run` now surfaces `pending_migrations` before `existing_project` when schema migrations are pending, and reports lock contention explicitly instead of masking it as `existing_project`.
+- **Clarified uncommitted `project_id` mismatch:** Added a specific `HEAD`-vs-working-tree `project_id` mismatch message during upgrade checks when tracked `.gald3r/.identity` differs from `HEAD`.
+
+---
+
 ## 6.6.112
 
 ### Summary
