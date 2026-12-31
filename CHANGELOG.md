@@ -16,6 +16,17 @@ gald3r uses [Semantic Versioning](https://semver.org/).
 
 ---
 
+## 6.6.123
+
+- **Bounded idle projection flush shutdown:** Capped the idle projection flush lock wait and shutdown wait so held locks or stalled flushes cannot leave project agents stuck in closing state or stall `host stop` and upgrades.
+- **No crash-restart loop while closing:** Prevented the machine host supervisor from repeatedly attempting crash restarts on a project agent that is already shutting down.
+- **MSI-parked process recognition:** Recognized Windows MSI-parked executable names during host liveness and stop checks immediately after an in-place upgrade.
+- **Clean up old update temp directories:** Suite updates now sweep leftover `.gald3r-update-*` folders from prior interrupted or locked Windows updates while keeping the active stage safe.
+- **Cap retries on mounted non-project folders:** Mounted folders missing `.gald3r` or `.identity` stop retrying after 5 attempts instead of looping every 30 minutes; unmounted drives continue retrying.
+- **Server-commit parity checks:** Enforced live World Tree parity checks before publishing future client releases (scoped to runtime and schema changes).
+
+---
+
 ## 6.6.119
 
 ### Summary
