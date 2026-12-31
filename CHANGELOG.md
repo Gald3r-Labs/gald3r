@@ -16,6 +16,23 @@ gald3r uses [Semantic Versioning](https://semver.org/).
 
 ---
 
+## 6.6.112
+
+### Summary
+
+Gald3r 6.6.112 is a major reliability and workflow patch bundling 27 verified fixes and improvements across Windows upgrades, linked Git worktrees, board responsiveness, JSON envelopes, cross-OS identity layout, and maintainer triage.
+
+### Added
+- **Cross-OS 4-file identity layout (Phase 1 dual-read):** `gald3r identity split` and `gald3r upgrade --split-identity` separate git-tracked `.gald3r_project/.project` and `.workspace` from gitignored `.user` and `.settings` (with per-machine `path.<machine_id>.*` keys, `.identity.bak` backup, automatic `.gitignore` entries, and transparent legacy `.gald3r/.identity` fallback).
+- **Read-only configuration inspection:** `gald3r project-agent inspect --json` and `gald3r workspace inspect --all --json` compare stored PostgreSQL state, effective values, override sources, local projections, and active `identity_layout`.
+- **Maintainer inbound `gfix` pull:** `gald3r gfix-harvest pull --maintainer` pulls redacted client/user-submitted `gfix` reports into `bugs/inbox/` with hash-suffixed filenames and fingerprint deduplication (requires paired server deployment).
+
+### Fixed
+- **Upgrade, installer & host close reliability:** Increased Windows installer graceful close wait to 15s with blocking executable basename logging; bounded `generated-files.lock` waits below the 20s HTTP close deadline and improved stuck-closing recovery; made `gald3r host stop` exit non-zero on timeout; refused `gald3r upgrade` inside linked Git worktrees; printed PowerShell-safe Git instructions for missing/ignored identity files; fixed `upgrade --dry-run` detection of text-slug project IDs; added `os.SameFile` fallback for mapped SMB drives.
+- **Board sync, hooks & CLI ergonomics:** Split `GetBugs`/`GetTasks` deadlines in the PreToolUse task-gate hook; skipped synchronous auto-sync on pure read-only commands (retained on mutating flags); added a lock-free fast path in `gald3r_api.account_ensure_retail`; standardized `--json` v2 envelopes across `feature list`, `subsystem list`, `config workflow`, and `task assessment status`; made `identity retarget` safe under `split_v2`; preserved UTF-8 BOMs on unmarked root instruction files; gated root-instruction user-edit bypass strictly on `root_instructions`; pruned stale `Full`-only commands when switching to `platform_native`; synced `workspace_role` on autonomous child registration; clarified `dispatch_failed (linked work present)` in deliverable status; conservative `stale-claims` recommendation.
+
+---
+
 ## 6.6.85
 
 ### Summary
