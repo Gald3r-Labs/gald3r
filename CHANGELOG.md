@@ -16,6 +16,16 @@ gald3r uses [Semantic Versioning](https://semver.org/).
 
 ---
 
+## 6.6.128
+
+- **Cap retries on deleted folders across mounted drives:** Refined Windows and POSIX mount-root detection so folders removed from mounted drives stop retrying after 5 attempts instead of repeating indefinitely.
+- **Bounded worker shutdown on project-agent close:** Wrapped project-agent worker waits in a 5-second bound so stalled background workers cannot wedge a project agent in closing state or delay `host stop` and upgrades.
+- **Legacy research import support:** Extended `gald3r librarian import-legacy` to read legacy markdown ingest notes and JSONL lead ledgers read-only and idempotently while preserving `reviewed`, `archived`, and `unavailable` statuses.
+- **Librarian project-type description:** Added a clear description for the `librarian` project type in `gald3r setup`.
+- **Hosted backend deployed in lockstep:** Hardened backend test, schema, and deployment checks and rolled out the matching live service update alongside **6.6.128**.
+
+---
+
 ## 6.6.123
 
 - **Bounded idle projection flush shutdown:** Capped the idle projection flush lock wait and shutdown wait so held locks or stalled flushes cannot leave project agents stuck in closing state or stall `host stop` and upgrades.
